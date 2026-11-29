@@ -1,0 +1,30 @@
+[
+  {
+    "label": "Run client",
+    "command": "dotnet",
+    "args": ["run", "--project", "Content.Client"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["ssp-run"]
+  },
+  {
+    "label": "Run client (Tools)",
+    "command": "dotnet",
+    "args": ["run", "--project", "Content.Client", "--configuration", "Tools"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["ssp-run-tools"]
+  },
+  {
+    "label": "Run server",
+    "command": "dotnet",
+    "args": ["run", "--project", "Content.Server"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["ssp-run"]
+  },
+  {
+    "label": "Run server (Tools)",
+    "command": "dotnet",
+    "args": ["run", "--project", "Content.Server", "--configuration", "Tools"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "tags": ["ssp-run-tools"]
+  }
+]
