@@ -1,0 +1,15 @@
+buzzochloricbees-effect-oh-god-bees = Вас облепили несметные полчища пчёл.
+buzzochloricbees-effect-its-the-bees = Это пчёлы, о боже, пчёлы.
+buzzochloricbees-effect-why-am-i-covered-in-bees = Вас облепили злые пчёлы.
+buzzochloricbees-effect-one-with-the-bees = Вы едины с пчёлами.
+buzzochloricbees-effect-squeaky-clean = Вы чувствуете себя до скрипа чистым, а пчёлы тем временем пытаются от вас избавиться.
+buzzochloricbees-effect-histamine-bee-allergy = Похоже, у вас сильная аллергия на пчёл.
+buzzochloricbees-effect-histamine-swells = В присутствии пчёл вы раздуваетесь, как воздушный шар.
+buzzochloricbees-effect-histamine-numb-to-the-bees = Вы нечувствительны к пчёлам.
+buzzochloricbees-effect-histamine-cannot-be-one-with-the-bees = Вы не едины с пчёлами.
+buzzochloricbees-effect-licoxide-electrifying = Пчёлы бьют током.
+buzzochloricbees-effect-licoxide-shocked-by-bee-facts = Вы в шоке от этих пяти фактов о пчёлах.
+buzzochloricbees-effect-licoxide-buzzed = Вы чувствуете лёгкое жужжание.
+buzzochloricbees-effect-licoxide-buzzes = Вы жужжите вместе с пчёлами.
+buzzochloricbees-effect-fiber-hairy = Вы покрываетесь пушком, словно пчела.
+buzzochloricbees-effect-fiber-soft = Вы ощущаете необычайно мягких пчёл.

@@ -1,0 +1,15 @@
+ent-ShotGunCabinetConstructed = шкаф для дробовиков
+    .desc = На небольшой табличке написано «Только для экстренных случаев», а рядом — инструкция по безопасному обращению с дробовиком. Ага, как же.
+    .suffix = свободный доступ
+ent-ShotGunCabinet = шкаф для дробовиков
+    .desc = На небольшой табличке написано «Только для экстренных случаев», а рядом — инструкция по безопасному обращению с дробовиком. Ага, как же.
+    .suffix = СБ
+ent-ShotGunCabinetOpen = { ent-ShotGunCabinet }
+    .desc = { ent-ShotGunCabinet.desc }
+    .suffix = открыт
+ent-ShotGunCabinetFilled = { ent-ShotGunCabinet }
+    .desc = { ent-ShotGunCabinet.desc }
+    .suffix = заполненный
+ent-ShotGunCabinetFilledOpen = { ent-ShotGunCabinet }
+    .desc = { ent-ShotGunCabinet.desc }
+    .suffix = заполненный, открыт

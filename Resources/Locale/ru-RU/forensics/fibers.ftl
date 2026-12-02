@@ -1,0 +1,30 @@
+forensic-fibers = {LOC($material)} волокна
+forensic-fibers-colored = {LOC($color)} {LOC($material)} волокна
+
+fibers-insulative = изолирующие
+fibers-insulative-frayed = потрёпанные изолирующие
+fibers-synthetic = синтетические
+fibers-leather = кожаные
+fibers-durathread = дуранитевые
+fibers-latex = латексные
+fibers-nitrile = нитриловые
+fibers-nanomachines = изолирующие наномашинные
+fibers-chameleon = голографические хамелеонные
+fibers-rubber = резиновые
+
+fibers-purple = фиолетовые
+fibers-red = красный
+fibers-black = чёрный
+fibers-blue = синий
+fibers-teal = бирюзовый
+fibers-brown = коричневый
+fibers-light-brown = светло-коричневый
+fibers-grey = серый
+fibers-green = зелёный
+fibers-orange = оранжевый
+fibers-white = белый
+fibers-yellow = жёлтый
+fibers-regal-blue = королевский синий
+fibers-olive = оливковый
+fibers-silver = серебристый
+fibers-gold = золотой

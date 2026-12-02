@@ -1,0 +1,50 @@
+<Document>
+  # Накопители энергии
+  Из-за [textlink="Наращивание мощности" link="Ramping"] важно иметь устройства хранения энергии, которые помогают сглаживать скачки и провалы в энергопотреблении, а также обеспечивают питание в случае дефицита энергии.
+
+  Каждый трансформатор для своего уровня напряжения ([color=orange]ВН[/color], [color=yellow]СН[/color] и [color=green]НН[/color]) имеет прикреплённую небольшую батарею для сглаживания незначительных скачков и провалов; однако это не спасёт при крупном дефиците в сети.
+
+  ## СМЭС
+
+  Сверхпроводящий магнитный накопитель энергии (СМЭС) — устройство, способное хранить большое количество энергии и быстро её отдавать.
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESBasic"/>
+  </Box>
+
+  Чтобы зарядить СМЭС, к кабельному терминалу, направленному на СМЭС, должно подводиться питание [color=orange]ВН[/color]. СМЭС будет забирать энергию из терминала и отдавать её снизу.
+
+  Терминал гарантирует, что [color=orange]вход ВН[/color] и [color=orange]выход ВН[/color] не соединяются.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="CableTerminal"/>
+    </Box>
+
+    <Box>
+      <GuideEntityEmbed Entity="CableHV" Caption="Выход"/>
+      <GuideEntityEmbed Entity="SMESBasic" Caption="" Margin="0"/>
+      <GuideEntityEmbed Entity="CableTerminal" Caption="" Margin="0" Rotation="270"/>
+      <GuideEntityEmbed Entity="CableHV" Caption="Вход"/>
+    </Box>
+  </Box>
+
+  СМЭС может хранить [color=orange][protodata="SMESBasic" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] энергии и выдавать максимум [color=orange][protodata="SMESBasic" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color] мощности.
+
+  Если батарея заполнена, СМЭС передаёт энергию, получаемую от входного кабеля, на выходной кабель. В случае дефицита энергии СМЭС наращивает отдачу, чтобы восполнить потребление.
+
+  ## Продвинутый СМЭС
+  Продвинутый СМЭС — более совершенная версия СМЭС, способная хранить ещё больше энергии.
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESAdvanced"/>
+  </Box>
+
+  В основном они используются в станционных массивах СМЭС для хранения больших объёмов энергии для энергосети станции.
+  Они дают инженерам время на настройку питания в начале раунда или обеспечивают питание при дефиците энергии на длительное время.
+
+  Продвинутый СМЭС может хранить [color=orange][protodata="SMESAdvanced" comp="Battery" member="MaxCharge" format="N0"/] Дж[/color] энергии и выдавать максимум [color=orange][protodata="SMESAdvanced" comp="PowerNetworkBattery" member="MaxSupply" format="N0"/] Вт[/color] мощности.
+
+  Помните, что это не волшебное решение проблемы дефицита энергии, и они не могут хранить бесконечную энергию.
+  Нагрузка станции быстро истощит эти батареи, если нет источника питания, частично их поддерживающего.
+</Document>

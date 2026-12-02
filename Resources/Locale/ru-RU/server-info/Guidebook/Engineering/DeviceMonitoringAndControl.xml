@@ -1,0 +1,39 @@
+<Document>
+  # Мониторинг и управление устройствами
+  Учитывая, что атмосферная сеть охватывает всю станцию, важно иметь возможность отслеживать и управлять устройствами из единого центра.
+
+  С помощью этих систем атмосферный отдел может отслеживать и контролировать атмосферу по всей станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+    <GuideEntityEmbed Entity="AirSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Воздушные сигнализации
+  </Box>
+  <Box>
+    [color=#999999][italic]Широкозонный мониторинг и управление атмосферными устройствами[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+  </Box>
+  <Box>
+    ## Компьютер атмосферных тревог
+  </Box>
+  <Box>
+    [color=#999999][italic]Мониторинг воздушных сигнализаций по всей станции[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAtmosMonitoring" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Монитор атмосферной сети
+  </Box>
+  <Box>
+    [color=#999999][italic]Мониторинг целых трубопроводных сетей[italic][/color]
+  </Box>
+
+</Document>

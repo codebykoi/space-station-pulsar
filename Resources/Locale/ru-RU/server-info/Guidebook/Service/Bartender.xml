@@ -1,0 +1,28 @@
+<Document>
+# Бармен
+У бармена довольно простая работа: подавать напитки. Люди будут подходить к вам и заказывать напитки, а ваша задача — просто вручить их им.
+
+[textlink="Нажмите здесь, чтобы увидеть полный список напитков." link="Drinks"]
+
+<Box>
+Ингредиенты для этих напитков можно найти в разных местах:
+</Box>
+<Box>
+<GuideEntityEmbed Entity="BoozeDispenser"/>
+<GuideEntityEmbed Entity="SodaDispenser"/>
+<GuideEntityEmbed Entity="VendingMachineBooze"/>
+</Box>
+
+<Box>
+Не забудьте про посуду, в которой их подавать!
+</Box>
+<Box>
+<GuideEntityEmbed Entity="DrinkGlass" Caption="Стакан"/>
+<GuideEntityEmbed Entity="DrinkGlassCoupeShaped"/>
+<GuideEntityEmbed Entity="DrinkShotGlass"/>
+<GuideEntityEmbed Entity="DrinkShaker"/>
+<GuideEntityEmbed Entity="DrinkJigger"/>
+</Box>
+
+Полный список напитков, которые можно заказать, приведён в разделе «Справочные таблицы».
+</Document>

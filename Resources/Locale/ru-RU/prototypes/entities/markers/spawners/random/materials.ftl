@@ -1,0 +1,12 @@
+ent-LootSpawnerMaterials = спавнер материалов
+    .suffix = строительные материалы
+    .desc = { "" }
+ent-LootSpawnerMaterialsSupplementary = спавнер материалов
+    .suffix = дополнительные материалы
+    .desc = { "" }
+ent-LootSpawnerMaterialsHighValueConstruction = спавнер ценных материалов
+    .suffix = строительные материалы
+    .desc = { "" }
+ent-LootSpawnerMaterialsHighValue = спавнер ценных материалов
+ent-LootSpawnerMaterialsSurplus = спавнер излишков материалов
+ent-LootSpawnerCableCoil = спавнер мотков кабеля

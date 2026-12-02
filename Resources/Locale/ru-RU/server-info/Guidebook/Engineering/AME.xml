@@ -1,0 +1,76 @@
+<Document>
+  # Двигатель на антиматерии (AME)
+  Двигатель на антиматерии — это вспомогательный генератор для станции, выдающий солидную порцию энергии в течение ограниченного времени.
+
+  В основном он помогает инженерам при запуске более крупных двигателей, таких как [textlink="двигатель сингулярности" link="SingularityEngine"] или [textlink="двигатель Теслы" link="TeslaEngine"], подпитывая [textlink="батареи" link="PowerStorage"] станции и продлевая время их работы.
+
+  ## Строительство
+  <Box>Необходимые детали:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AmeController"/>
+  <GuideEntityEmbed Entity="AmePartFlatpack"/>
+  <GuideEntityEmbed Entity="AmeJar"/>
+  </Box>
+
+  Контроллер AME — это часть двигателя, которая подаёт энергию в сеть станции через [textlink="высоковольтное соединение" link="VoltageNetworks"].
+  Поэтому строительство AME лучше начинать с установки контроллера поверх [color=orange]высоковольтного провода[/color].
+
+  На большинстве станций есть открытая [color=orange]высоковольтная проводка[/color] или специально отведённые места, куда можно прикрутить контроллер AME, чтобы он подключился к сети.
+
+  Экранирование AME — это физическая конструкция, из которой состоит двигатель на антиматерии. Оно создаётся путём превращения плоских упаковок AME в экранирование с помощью мультитула.
+
+  Чтобы построить AME, начните выкладывать квадрат из плоских упаковок AME размером 3x3 или больше, стараясь максимизировать число «центральных» элементов, окружённых со всех восьми сторон.
+  Чем больше центральных элементов, тем больше ядер будет у вашего AME и тем больше энергии он сможет безопасно выдавать.
+
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+
+  После этого с помощью мультитула превратите каждую плоскую упаковку AME в экранирование — и у вас получится готовая конфигурация AME.
+
+  <GuideEntityEmbed Entity="AmeController" Caption=""/>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="AmeShielding" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Пример конфигурации с одним ядром[/italic][/color]
+  </Box>
+
+  ## Эксплуатация
+  Чтобы запустить AME, вставьте банку с топливом в контроллер AME и установите безопасную скорость впрыска.
+
+  Безопасный уровень инжекции — это значение, при котором АМЕ может безопасно работать без перегрева, выдавая при этом максимальную мощность.
+
+  Этот уровень всегда равен удвоенному количеству ядер.
+
+  Например, у АМЕ с одним ядром безопасный уровень инжекции равен 2. С двумя ядрами он составит 4, и так далее.
+
+  Превышение этого соотношения рано или поздно приведёт к [color=#ff0000]перегреву[/color] двигателя и, вскоре после этого, к [color=#ff0000]взрыву[/color].
+
+  Контроллер АМЕ будет [textlink="сообщать" link="InspectingPower"] как о количестве энергии, подаваемой в сеть, так и о теоретической максимальной мощности, которую он мог бы выдать при необходимости.
+
+</Document>

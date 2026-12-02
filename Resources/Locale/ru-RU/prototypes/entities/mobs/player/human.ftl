@@ -1,0 +1,15 @@
+ent-MobHumanSyndicateAgentBase = агент Синдиката
+    .suffix = человек, базовый
+    .desc = { "" }
+ent-MobHumanSyndicateAgent = агент Синдиката
+    .suffix = человек, предатель
+    .desc = { "" }
+ent-MobHumanSyndicateAgentMedic = боевой медик Синдиката
+ent-MobHumanSyndicateAgentSpy = шпион Синдиката
+ent-MobHumanSyndicateAgentThief = вор Синдиката
+ent-MobHumanSyndicateAgentNukeops = { ent-MobHumanSyndicateAgentBase }
+    .suffix = человек, ядерный оперативник
+    .desc = { "" }
+ent-MobHumanNukeOp = ядерный оперативник
+ent-MobHumanLoneNuclearOperative = одинокий оперативник
+ent-MobHumanWizard = волшебник

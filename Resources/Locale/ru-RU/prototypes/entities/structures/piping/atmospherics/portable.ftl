@@ -1,0 +1,11 @@
+ent-PortableScrubber = портативный скруббер
+    .desc = Скруббит — и при этом портативен!
+ent-SpaceHeater = космический обогреватель
+    .desc = Устройство на блюспейс-технологиях, изменяющее локальную температуру. В обиходе называется «космическим обогревателем».
+    .suffix = незакреплённый
+ent-SpaceHeaterAnchored = { ent-SpaceHeater }
+    .desc = { ent-SpaceHeater.desc }
+    .suffix = закреплённый
+ent-SpaceHeaterEnabled = { ent-SpaceHeater }
+    .desc = { ent-SpaceHeater.desc }
+    .suffix = закреплённый, включённый

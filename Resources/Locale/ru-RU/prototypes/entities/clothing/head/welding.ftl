@@ -1,0 +1,9 @@
+ent-WeldingMaskBase = сварочная маска
+ent-ClothingHeadHatWelding = сварочная маска
+    .desc = Наголовная лицевая маска, предназначенная для полной защиты глаз владельца от сварочной дуги.
+ent-ClothingHeadHatWeldingMaskFlame = сварочная маска с пламенем
+    .desc = Раскрашенный сварочный шлем, на этот раз с языками пламени.
+ent-ClothingHeadHatWeldingMaskFlameBlue = сварочная маска с синим пламенем
+    .desc = Раскрашенный сварочный шлем, на этот раз с синим пламенем.
+ent-ClothingHeadHatWeldingMaskPainted = раскрашенная сварочная маска
+    .desc = Сварочный шлем, выкрашенный в багряный цвет.

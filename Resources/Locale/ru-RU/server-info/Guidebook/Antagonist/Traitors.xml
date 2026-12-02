@@ -1,0 +1,112 @@
+<Document>
+  # Предатели
+
+  <Box>
+    [color=#999999][italic]«ВИСКИ. ЭХО. ВИСКИ. ЛИМА. АЛЬФА. ДЕЛЬТА. АГЕНТ, ВЫ АКТИВИРОВАНЫ.»[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandSyndicateRecruitment" Caption=""/>
+  </Box>
+  Предатели — антагонисты, работающие на [color=#ff0000]Синдикат.[/color] Вы — спящий агент, имеющий доступ к различным инструментам и оружию через свой [bold]аплинк[/bold].
+  Также вы получаете [bold]кодовые слова[/bold] для опознания других агентов, а слаженная команда предателей способна добиться [italic]жестоких результатов.[/italic]
+
+  Предателем может оказаться кто угодно, кроме [textlink="глав отделов" link="Command"] и членов [textlink="Службы безопасности" link="Security"].
+
+  ## Аплинк и активация
+  [color=cyan]Аплинк[/color] — ваш важнейший инструмент как предателя. Вы можете обменять 20 [color=red]телекристаллов[/color] (ТК), с которыми начинаете, на предметы, которые помогут вам выполнить цели.
+
+  Нажав [color=yellow][bold][keybind="OpenCharacterMenu"][/bold][/color], вы увидите свой личный код аплинка. Чтобы активировать аплинк, установите рингтон КПК на этот код. Это сработает с [bold]любым КПК и для любого человека[/bold], так что остерегайтесь делиться кодом!
+  Нажатие [color=yellow][bold][keybind="OpenCharacterMenu"][/bold][/color] также позволяет просмотреть ваши цели и кодовые слова.
+
+  Если на момент активации у вас нет КПК, вам выдаётся [color=cyan]имплант аплинка[/color] [bold]за полную стоимость импланта в [color=red]ТК[/color].[/bold]
+  Доступ к нему можно получить с панели быстрого доступа.
+  <Box>
+    <GuideEntityEmbed Entity="PassengerPDA" Caption="КПК"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Телекристаллы"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Имплант аплинка"/>
+  </Box>
+
+  [bold]Обязательно закрывайте аплинк в КПК, чтобы никто другой его не увидел.[/bold] Вам ведь не нужно, чтобы [color=#cb0000]СБ[/color] заметила его у вас и конфисковала!
+
+  Имплантированные аплинки обычно недоступны для других людей, поэтому у них нет защитных мер. Однако их можно извлечь из вас пустым имплантером.
+
+  <Box>
+    <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Оружие"/>
+    <GuideEntityEmbed Entity="MagazineBoxLightRifle" State="icon" Caption="Боеприпасы"/>
+    <GuideEntityEmbed Entity="C4" Caption="Взрывчатка"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="Экипировка"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Химикаты"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Обман"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Саботаж"/>
+    <GuideEntityEmbed Entity="StorageImplanter" Caption="Импланты"/>
+    <GuideEntityEmbed Entity="MobMonkeySyndicateAgentNukeops" Caption="Союзники"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Бесполезное"/>
+  </Box>
+
+  Покупки в аплинке должны помогать вам выполнять цели. Некоторое снаряжение может оказаться бесполезным, и вам придётся выбирать между скрытностью и открытой атакой.
+
+  ## Координация
+  Кодовые слова — это слова или фразы, которые знает каждый предатель. Они дают незаметный способ опознать или установить контакт с другим предателем, что может пригодиться, если ваша цель включает [italic][color=cyan]помощь ему с его целями.[/color][/italic]
+
+  Когда вы найдёте союзников, [bold]вы можете снять [color=red]телекристаллы[/color] со своего аплинка и передать им.[/bold] Они смогут положить их в свой аплинк и потратить на себя.
+
+  Некоторые предложения в вашем аплинке стоят больше 20 ТК, так что если вы хотите их купить, придётся скидываться.
+
+  ## Убийство
+  Одной из ваших целей может быть [italic][color=cyan]убить или бросить члена экипажа.[/color][/italic]
+
+  Вы можете [color=cyan]бросить[/color] свою цель, [bold]не дав ей добраться до ЦентКома[/bold] на эвакуационном шаттле или спасательной капсуле.
+
+  Если вы не можете бросить цель или она слишком важна, чтобы оставлять её в живых, придётся испачкать руки и [color=cyan]убить[/color] её. Убедитесь, что ваша цель мертва к моменту, [bold]когда эвакуационный шаттл прибудет в ЦентКом,[/bold] и не дайте её реанимировать.
+
+  Помните, Синдикату нужна смерть только ваших целей. [color=red]Старайтесь избегать массовых убийств и серьёзного ущерба станции,[/color] ведь чем больше невинных жизней вы заберёте, тем большей обузой станете.
+
+  ## Уклонение и самоликвидация
+  Ваши цели могут требовать, чтобы вы [italic][color=cyan]добрались до ЦентКома, не будучи убитым или схваченным.[/color][/italic] Не позволяйте [color=#cb0000]Службе безопасности[/color] остановить вас: выполните остальные цели и [bold]вернитесь живым.[/bold]
+
+  В качестве альтернативы ваши цели могут требовать, чтобы вы [italic][color=cyan]погибли славной смертью.[/color][/italic] [bold]Проследите за тем, чтобы не вернуться с того света,[/bold] иначе рискуете очнуться в наручниках.
+
+  ## Присвоение
+  Чаще всего вам придётся [italic][color=cyan]украсть вещь, принадлежащую главе отдела.[/color][/italic]
+
+  Цель может находиться в кабинете главы или при нём самом. Если обчистить карманы не выйдет, возможно, придётся убить того, кто её носит.
+
+  Среди задач, которые вам могут поручить:
+  - Украсть [bold]ID-карту[/bold], [bold]антикварный лазерный пистолет[/bold], [bold]джетпак[/bold] или [bold]диск ядерной аутентификации[/bold] у [color=yellow]капитана[/color].
+  <Box>
+    <GuideEntityEmbed Entity="CaptainIDCard" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponAntiqueLaser" Caption=""/>
+    <GuideEntityEmbed Entity="JetpackCaptainFilled" Caption=""/>
+    <GuideEntityEmbed Entity="NukeDisk" Caption=""/>
+  </Box>
+  - Украсть [bold]гипоспрей[/bold] или [bold]портативный монитор экипажа[/bold] у [color=#5b97bc]главного врача[/color].
+  <Box>
+    <GuideEntityEmbed Entity="Hypospray" Caption=""/>
+    <GuideEntityEmbed Entity="HandheldCrewMonitorEmpty" Caption=""/>
+  </Box>
+  - Украсть [bold]экспериментальный скафандр[/bold] или [bold]ручной телепорт[/bold] у [color=#c96dbf]научного руководителя[/color].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitRd" Caption=""/>
+    <GuideEntityEmbed Entity="HandTeleporter" Caption=""/>
+  </Box>
+  - Украсть [bold]энергетический магнум[/bold] у [color=#cb0000]главы службы безопасности[/color].
+  <Box>
+    <GuideEntityEmbed Entity="WeaponEnergyMagnum" Caption=""/>
+  </Box>
+  - Украсть [bold]продвинутые магнитные ботинки[/bold] у [color=#f39f27]старшего инженера[/color].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingShoesBootsMagAdv" Caption=""/>
+  </Box>
+  - Украсть [bold]цифровую доску заявок[/bold] у [color=#b18644]квартирмейстера[/color].
+  <Box>
+    <GuideEntityEmbed Entity="BoxFolderQmClipboard" Caption=""/>
+  </Box>
+  - Разделать Иана, собаку [color=#9fed58]главы персонала[/color], и добыть [bold]мясо корги[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="MobCorgiIan" Caption=""/>
+    <GuideEntityEmbed Entity="FoodMeatCorgi" Caption=""/>
+  </Box>
+
+</Document>

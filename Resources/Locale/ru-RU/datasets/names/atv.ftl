@@ -1,0 +1,16 @@
+descriptions-atv-dataset-1 = Вездеход по всем плиткам.
+descriptions-atv-dataset-2 = Автомобиль, Топчущий Вредителей.
+descriptions-atv-dataset-3 = Аппетитный Тушёный Витамин.
+descriptions-atv-dataset-4 = Автомобиль, Тянущий Второй.
+descriptions-atv-dataset-5 = Автоматически Типизированная Величина.
+descriptions-atv-dataset-6 = Автомобиль Травмирующей Взаимопомощи.
+descriptions-atv-dataset-7 = Алгоритмически Транслируемый Вирус.
+descriptions-atv-dataset-8 = Алкогольная Тоддлерская Вакансия.
+descriptions-atv-dataset-9 = Агрессивно Терзающий Вулкан.
+descriptions-atv-dataset-10 = А-Теле Видение.
+descriptions-atv-dataset-11 = Аляповато-Твикающий Вагабонд.
+descriptions-atv-dataset-12 = Арт-Трагедийный Волонтёр.
+descriptions-atv-dataset-13 = Автоматическая Тако-Вакансия.
+descriptions-atv-dataset-14 = Альтернативно-Термоядерный Вид.
+descriptions-atv-dataset-15 = Абсолютно Тотальные Виргины.
+descriptions-atv-dataset-16 = Абсолютно Тошнотный Вездеход.

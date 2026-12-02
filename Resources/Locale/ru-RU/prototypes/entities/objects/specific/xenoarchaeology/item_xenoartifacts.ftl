@@ -1,0 +1,13 @@
+ent-BaseXenoArtifactItem = артефакт
+    .desc = Странный артефакт из неведомых времён. Судя по виду, время было что надо. Идеально лежит в руке.
+ent-DummyArtifactItem = артефакт
+    .desc = { ent-BaseXenoArtifactItem.desc }
+    .suffix = отладочный
+ent-ComplexXenoArtifactItem = { ent-BaseXenoArtifactItem }
+    .desc = { ent-BaseXenoArtifactItem.desc }
+    .suffix = с ладонь
+ent-ArtifactFragment = фрагмент артефакта
+    .desc = Обломок артефакта. Возможно, его удастся починить, если набрать побольше таких.
+ent-ArtifactFragment1 = { ent-ArtifactFragment }
+    .desc = { ent-ArtifactFragment.desc }
+    .suffix = одиночный

@@ -1,0 +1,15 @@
+ent-BaseSoap = мыло
+ent-Soap = { ent-BaseSoap }
+    .desc = Дешёвый кусок мыла. Ничем не пахнет.
+ent-SoapNT = { ent-BaseSoap }
+    .desc = Кусок мыла от Нанотрейзен. Пахнет плазмой.
+ent-SoapDeluxe = { ent-BaseSoap }
+    .desc = Люксовый кусок мыла от Waffle Co. Пахнет клубникой.
+ent-SoapSyndie = { ent-BaseSoap }
+    .desc = Кусок мыла, которому нельзя доверять. Пахнет страхом.
+ent-SoapletSyndie = мыльце
+    .desc = Крошечный кусочек мыла Синдиката.
+ent-SoapHomemade = { ent-BaseSoap }
+    .desc = Кусок мыла домашней варки. Пахнет... ну, вы поняли...
+ent-SoapOmega = омега-мыло
+    .desc = Самое совершенное мыло, известное человечеству. Пахнет блюспейсом.

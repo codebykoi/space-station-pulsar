@@ -62,10 +62,24 @@ namespace Content.Client.Info
             AddSection(info, MakeSection(title, path, markup, _resourceManager));
         }
 
+        /// <summary>
+        /// _PulsarPatch
+        /// </summary>
         private static Control MakeSection(string title, string path, bool markup, IResourceManager res)
         {
-            return new InfoSection(title, res.ContentFileReadAllText($"/ServerInfo/{path}"), markup);
+            var loc = IoCManager.Resolve<ILocalizationManager>();
+            var culture = loc.DefaultCulture?.Name;
+            var targetPath = $"/ServerInfo/{path}";
+            if (!string.IsNullOrEmpty(culture))
+            {
+                var localized = $"/Locale/{culture}/server-info/{path}";
+                if (res.ContentFileExists(localized))
+                    targetPath = localized;
+            }
+
+            return new InfoSection(title, res.ContentFileReadAllText(targetPath), markup);
         }
+
 
     }
 }

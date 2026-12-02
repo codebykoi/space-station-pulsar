@@ -1,0 +1,41 @@
+<Document>
+  # Трубные сети
+  Трубные сети — в обиходе «пайпнеты» — это совокупность соединённых между собой [textlink="труб" link="Pipes"], как правило, объединённых общей задачей.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+
+  Трубные сети используются по всей станции для подачи, отвода и иного перемещения газов.
+  Отличные примеры — станционные сети распределения (Дистро) и отходов (Вейстнет): первая подаёт пригодный для дыхания воздух, вторая отводит отработанный газ.
+
+  ## Как работают трубные сети
+  В Space Station 14 трубные сети ведут себя как единый замкнутый объём с точками входа и выхода на концах сети.
+  Если нагнетать или откачивать газ с помощью [textlink="насоса" link="Pumps"], это повлияет на всю сеть, а не только на трубу, к которой он подключён.
+
+  Трубные сети разделяются только устройствами, способными прервать поток, либо определёнными устройствами.
+  Например, [textlink="насос давления" link="Pumps"] не пропустит газ, если он не запитан и ему нечего перекачивать.
+
+  Примеры устройств, разделяющих трубные сети:
+  - [textlink="Насосы давления и объёмные насосы" link="Pumps"]
+  - [textlink="Газовые смесители и фильтры" link="MixingAndFiltering"]
+  - [textlink="Все виды клапанов" link="Valves"]
+  - [textlink="Радиаторы" link="Radiators"]
+
+  Ниже показан пример разделения трубной сети на две отдельные сети с помощью [textlink="насоса" link="Pumps"]:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Трубная сеть 1" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Разделитель сетей" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Трубная сеть 2" Rotation="90"/>
+  </Box>
+
+</Document>

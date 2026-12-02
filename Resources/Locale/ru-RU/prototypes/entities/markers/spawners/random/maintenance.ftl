@@ -1,0 +1,15 @@
+ent-MaintenanceFluffSpawner = спавнер лута из техтоннелей
+    .suffix = хлам+одежда
+    .desc = { "" }
+ent-MaintenanceToolSpawner = спавнер лута из техтоннелей
+    .suffix = инструменты+батареи+материалы
+    .desc = { "" }
+ent-MaintenanceWeaponSpawner = спавнер лута из техтоннелей
+    .suffix = металлолом+оружие
+    .desc = { "" }
+ent-MaintenancePlantSpawner = спавнер лута из техтоннелей
+    .suffix = растения
+    .desc = { "" }
+ent-MaintenanceInsulsSpawner = спавнер лута из техтоннелей
+    .suffix = изолированные перчатки, безопасные
+    .desc = { "" }

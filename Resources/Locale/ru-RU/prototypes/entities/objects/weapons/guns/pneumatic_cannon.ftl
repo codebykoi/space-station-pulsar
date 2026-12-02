@@ -1,0 +1,15 @@
+ent-WeaponImprovisedPneumaticCannon = самодельная пневматическая пушка
+    .desc = Собрана из трубы, пары стяжек и пневматической пушки. Не принимает баллоны с недостаточным количеством газа.
+ent-LauncherCreamPie = пирогомёт
+    .desc = Зарядите кремовым пирогом для оптимального результата.
+    .suffix = пустой
+ent-BorgLauncherCreamPie = экспериментальный пирогомёт
+    .desc = Доставьте экипажу щедрую порцию крема прямо в лицо! Со временем автоматически печёт пироги.
+ent-LauncherSyringe = шприцемёт
+    .desc = Зарядите отравленными шприцами для оптимального веселья.
+ent-WeaponImprovisedPneumaticCannonGun = { ent-WeaponImprovisedPneumaticCannon }
+    .desc = { ent-WeaponImprovisedPneumaticCannon.desc }
+    .suffix = с баллоном
+ent-WeaponImprovisedPneumaticCannonAdmeme = { ent-WeaponImprovisedPneumaticCannon }
+    .desc = { ent-WeaponImprovisedPneumaticCannon.desc }
+    .suffix = адмем

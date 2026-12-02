@@ -1,0 +1,15 @@
+ent-DecalSpawnerDirtSingle = { ent-DecalSpawnerBase }
+    .suffix = грязь, радиус 0
+    .desc = { "" }
+ent-DecalSpawnerDirtNear = { ent-DecalSpawnerBase }
+    .suffix = грязь, радиус 1.5
+    .desc = { "" }
+ent-DecalSpawnerDirtWide = { ent-DecalSpawnerBase }
+    .suffix = грязь, радиус 3
+    .desc = { "" }
+ent-DecalSpawnerDirtMonospace = { ent-DecalSpawnerBase }
+    .suffix = грязь, моноширинная, радиус 1
+    .desc = { "" }
+ent-DecalSpawnerBurns = { ent-DecalSpawnerBase }
+    .suffix = подпалины, радиус 1
+    .desc = { "" }

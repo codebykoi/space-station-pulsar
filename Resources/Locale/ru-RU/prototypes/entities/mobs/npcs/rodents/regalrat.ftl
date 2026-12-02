@@ -1,0 +1,9 @@
+ent-MobRatKing = крысиный король
+    .desc = Он тут крыса. Он тут правила пишет.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobRatKingBuff = { ent-MobRatKing }
+    .desc = { ent-MobRatKing.desc }
+    .suffix = усиленный
+ent-MobRatServant = крысиный слуга
+    .desc = Он мини-крыса. Он правила не пишет.
+    .suffix = { ent-SimpleMobBase.suffix }

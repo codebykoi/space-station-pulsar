@@ -1,0 +1,15 @@
+ent-MobBaseKobold = кобольд
+    .desc = Кобольды — двоюродные родственники разумной расы ящеролюдей. Они сливаются с окружающей средой и столь же мерзки, как обезьяны: готовы выдрать вам волосы и заколоть до смерти.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobKobold = кобольд
+    .desc = Кобольды — двоюродные родственники разумной расы ящеролюдей. Они сливаются с окружающей средой и столь же мерзки, как обезьяны: готовы выдрать вам волосы и заколоть до смерти.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobBaseSyndicateKobold = { ent-MobBaseKobold }
+    .desc = { ent-MobBaseKobold.desc }
+    .suffix = база Синдиката
+ent-MobKoboldSyndicateAgent = { ent-MobBaseKobold }
+    .desc = { ent-MobBaseKobold.desc }
+    .suffix = агент Синдиката
+ent-MobKoboldSyndicateAgentNukeops = { ent-MobBaseKobold }
+    .desc = { ent-MobBaseKobold.desc }
+    .suffix = ядерный оперативник

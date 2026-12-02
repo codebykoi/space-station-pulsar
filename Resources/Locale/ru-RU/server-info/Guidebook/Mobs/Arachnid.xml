@@ -1,0 +1,32 @@
+<Document>
+  # Арахниды
+
+  <Box>
+    <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
+  </Box>
+
+  ## Общая информация
+
+  Арахниды могут использовать паутину для переноски мелких предметов, что фактически даёт им [color=lightgreen]два дополнительных кармана[/color] для хранения вещей.
+
+  Благодаря крепким клыкам их атаки без оружия наносят колющий урон.
+
+  Их звериная пищеварительная система позволяет [color=lightgreen]переваривать сырое мясо и кровь[/color] без вредных последствий.
+  Они [color=palevioletred]травятся[/color] аллицином (содержится в чесноке и луке) и теобромином (содержится в напитках с кофеином и шоколаде).
+
+  Их голубая кровь имеет медную основу и восполняется за счёт усвоения меди, а не железа.
+
+  Они [color=palevioletred]задыхаются на 50% быстрее[/color] и [color=palevioletred]восстанавливаются от удушья на 100% медленнее[/color].
+
+  ## Шелководство
+
+  <Box>
+    <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingUniformJumpskirtWeb" Caption=""/>
+    <GuideEntityEmbed Entity="WebShield" Caption=""/>
+    <GuideEntityEmbed Entity="WallWeb" Caption=""/>
+  </Box>
+
+  Арахниды могут по желанию производить шёлк, расплачиваясь за это усилением голода. Из шёлка можно создавать одежду, мебель и даже целые стены.
+
+</Document>

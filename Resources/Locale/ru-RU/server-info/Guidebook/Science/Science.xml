@@ -1,0 +1,54 @@
+<Document>
+# Наука
+[color=#c96dbf]Наука[/color], которую часто называют «Исследованиями и разработками», — это работа, заключающаяся в генерации очков исследований для открытия новых технологий и использовании этих технологий для производства новых предметов на станках, чтобы помочь станции.
+
+## Персонал
+Штат [color=#c96dbf]Науки[/color] состоит из научных ассистентов и учёных. [color=#c96dbf]Наукой[/color] руководит научный руководитель.
+
+  <Box>
+   <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="Учёный"/>
+   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="НР"/>
+  </Box>
+
+## Технологии
+  <Box>
+    <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
+    <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+  </Box>
+Самое важное в вашем отделе — это сервер НИОКР, хранящий открытые технологии, и консоль НИОКР, позволяющая открывать [color=#a4885c]технологии[/color].
+
+Каждая технология стоит [color=#a4885c]очков исследований[/color] и открывает рецепты на станках. У некоторых технологий также есть предварительные требования, которые нужно открыть, прежде чем вы сможете их исследовать.
+
+[textlink="Нажмите здесь, чтобы увидеть список технологий." link="Technologies"].
+
+## Дисциплины
+Технологии распределены по 4 различным дисциплинам:
+  <Box>
+    <GuideEntityEmbed Entity="Wrench" Caption="Промышленная"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Экспериментальная"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Гражданская служба"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
+  </Box>
+
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Используйте ближайшую консоль НИОКР, чтобы узнать, какие исследования скрыты за каждым древом дисциплин.
+
+## Уровни
+Каждое древо дисциплин имеет до 3 уровней технологий. В начале единственный открытый и доступный вам уровень — это уровень 1.
+
+Чтобы продвинуться дальше, необходимо исследовать до [color=brown]75%[/color] текущего уровня, чтобы перейти на следующий. Так, чтобы открыть исследования T2, нужно исследовать 75% T1.
+
+А вот на [color=green]3-м уровне[/color] начинается самое интересное. Если вы исследуете технологию T3, вы [color=brown]блокируете[/color] технологии T3 из других дисциплин. Если, конечно, не найдёте другой способ обойти это... вероятно, стоит спросить вашего [color=purple]научного руководителя[/color].
+
+## Токарные станки
+  <Box>
+    <GuideEntityEmbed Entity="Protolathe"/>
+    <GuideEntityEmbed Entity="CircuitImprinter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ExosuitFabricator"/>
+    <GuideEntityEmbed Entity="MedicalTechFab"/>
+    <GuideEntityEmbed Entity="SecurityTechFab"/>
+  </Box>
+За токарным станком вы можете выбрать сервер, чтобы он мог печатать любые открытые вами рецепты. Рецепты требуют различных материалов (сталь, стекло, пластик, золото, плазма), которые можно получить в отделе снабжения или у утилизаторов.
+
+</Document>

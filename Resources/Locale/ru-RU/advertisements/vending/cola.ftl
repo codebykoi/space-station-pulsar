@@ -1,0 +1,12 @@
+advertisement-cola-1 = Освежает!
+advertisement-cola-2 = Надеемся, вам хочется пить!
+advertisement-cola-3 = Продано более миллиона напитков!
+advertisement-cola-4 = Хотите пить? Почему бы не кола?
+advertisement-cola-5 = Угощайтесь, выпейте!
+advertisement-cola-6 = Пейте до дна!
+advertisement-cola-7 = Лучшие напитки в галактике!
+advertisement-cola-8 = Куда лучше, чем «Доктор Гибб»!
+thankyou-cola-1 = Откройте баночку и наслаждайтесь!
+thankyou-cola-2 = Бам! Получай, жажда!
+thankyou-cola-3 = Надеемся, вам понравится вкус!
+thankyou-cola-4 = Наслаждайтесь напитком с сахаром!

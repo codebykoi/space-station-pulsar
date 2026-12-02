@@ -1,0 +1,11 @@
+advertisement-magivend-1 = Швыряйте заклинания как положено — с МагиВенд!
+advertisement-magivend-2 = Сам себе Гудини! Используйте МагиВенд!
+advertisement-magivend-3 = FJKLFJSD
+advertisement-magivend-4 = AJKFLBJAKL
+advertisement-magivend-5 = >MFW
+advertisement-magivend-6 = ХОНК!
+advertisement-magivend-7 = EI NATH
+advertisement-magivend-8 = Уничтожьте станцию!
+advertisement-magivend-9 = Техника, искривляющая пространство-время!
+advertisement-magivend-10 = 1234 ПСИХИ LOL!
+advertisement-magivend-11 = НАР'СИ, ВОССТАНЬ!!!

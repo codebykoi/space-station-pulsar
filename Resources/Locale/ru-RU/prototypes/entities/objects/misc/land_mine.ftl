@@ -1,0 +1,13 @@
+ent-LandMineKickUnarmed = пинающая мина
+ent-LandMineKick = { ent-LandMineKickUnarmed }
+    .suffix = взведённая
+    .desc = { "" }
+ent-LandMineModularUnarmed = модульная мина
+    .desc = Эта крошка может таить в себе любую угрозу. Или велосипедный гудок.
+ent-LandMineModular = { ent-LandMineModularUnarmed }
+    .desc = { ent-LandMineModularUnarmed.desc }
+    .suffix = взведённая
+ent-LandMineExplosiveUnarmed = взрывная мина
+ent-LandMineExplosive = { ent-LandMineExplosiveUnarmed }
+    .suffix = взведённая
+    .desc = { "" }

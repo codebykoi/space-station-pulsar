@@ -1,0 +1,11 @@
+ent-WeaponEnergyTurretStationBase = сторожевая турель
+    .desc = Высокотехнологичная автономная система вооружения, созданная для того, чтобы не пускать посторонних в охраняемые зоны.
+ent-WeaponEnergyTurretAI = { ent-WeaponEnergyTurretStationBase }
+    .desc = { ent-WeaponEnergyTurretStationBase.desc }
+    .suffix = ИИ, силикон
+ent-WeaponEnergyTurretSecurity = { ent-WeaponEnergyTurretStationBase }
+    .desc = { ent-WeaponEnergyTurretStationBase.desc }
+    .suffix = СБ
+ent-WeaponEnergyTurretCommand = { ent-WeaponEnergyTurretStationBase }
+    .desc = { ent-WeaponEnergyTurretStationBase.desc }
+    .suffix = Командование

@@ -1,0 +1,10 @@
+ent-Cane = трость
+    .desc = Деревянная трость.
+ent-CaneBlade = трость-клинок
+    .desc = Острый клинок с рукоятью в форме трости.
+ent-CaneSheath = { ent-Cane }
+    .desc = { ent-Cane.desc }
+    .suffix = пустая
+ent-CaneSheathFilled = { ent-Cane }
+    .desc = { ent-Cane.desc }
+    .suffix = заполненная

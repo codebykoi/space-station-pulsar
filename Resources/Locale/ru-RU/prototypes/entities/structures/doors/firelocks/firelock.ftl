@@ -1,0 +1,9 @@
+ent-BaseFirelock = противопожарный шлюз
+    .desc = Примените лом.
+ent-Firelock = { ent-BaseFirelock }
+    .desc = { ent-BaseFirelock.desc }
+ent-FirelockGlass = стеклянный противопожарный шлюз
+    .desc = { ent-BaseFirelock.desc }
+ent-FirelockEdge = противопожарный шлюз
+    .desc = { ent-BaseFirelock.desc }
+    .suffix = краевой

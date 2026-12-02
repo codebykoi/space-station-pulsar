@@ -1,0 +1,16 @@
+ent-SaxophoneInstrument = саксофон
+    .desc = Инструмент. Из него вполне можно наскрести сырой джаз.
+ent-HarmonicaInstrument = губная гармошка
+    .desc = { ent-BaseHandheldInstrument.desc }
+ent-ClarinetInstrument = кларнет
+    .desc = Сквидвард Тентаклейс.
+ent-FluteInstrument = флейта
+    .desc = Достигает новых вершин ужасающей пронзительности.
+ent-RecorderInstrument = блокфлейта
+    .desc = Бывает разных цветов из модного пластика!
+ent-PanFluteInstrument = флейта Пана
+    .desc = Идеально, чтобы выманить древних мифических существ на танец.
+ent-OcarinaInstrument = окарина
+    .desc = Хороша для колыбельных.
+ent-BagpipeInstrument = волынка
+    .desc = Отлично сочетается с килтом.

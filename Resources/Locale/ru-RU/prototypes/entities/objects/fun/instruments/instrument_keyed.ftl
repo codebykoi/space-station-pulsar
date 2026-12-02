@@ -1,0 +1,12 @@
+ent-SynthesizerInstrument = синтезатор
+    .desc = { ent-BaseHandheldInstrument.desc }
+ent-SuperSynthesizerInstrument = суперсинтезатор
+    .desc = Гремит на весь квартал MIDI-файлами из Touhou с 2020 года.
+    .suffix = админский
+ent-SuperSynthesizerNoLimitInstrument = { ent-SuperSynthesizerInstrument }
+    .desc = { ent-SuperSynthesizerInstrument.desc }
+    .suffix = безлимитный админский
+ent-AccordionInstrument = аккордеон
+    .desc = { ent-BaseHandheldInstrument.desc }
+ent-KalimbaInstrument = калимба
+    .desc = Вся мощь пианино — в ваших больших пальцах.

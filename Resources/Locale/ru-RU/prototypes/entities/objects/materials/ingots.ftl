@@ -1,0 +1,14 @@
+ent-IngotBase = { ent-SolutionCryo }
+    .desc = Тяжёлый металлический слиток с выдавленным логотипом Нанотрейзен.
+ent-IngotGold = золотой слиток
+    .desc = { ent-IngotBase.desc }
+    .suffix = полный
+ent-IngotGold1 = золотой слиток
+    .desc = { ent-IngotBase.desc }
+    .suffix = одиночный
+ent-IngotSilver = серебряный слиток
+    .desc = { ent-IngotBase.desc }
+    .suffix = полный
+ent-IngotSilver1 = серебряный слиток
+    .desc = { ent-IngotBase.desc }
+    .suffix = одиночный

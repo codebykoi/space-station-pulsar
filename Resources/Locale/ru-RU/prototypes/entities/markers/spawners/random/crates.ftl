@@ -1,0 +1,9 @@
+ent-CrateEmptySpawner = спавнер пустых ящиков
+ent-CrateFilledSpawner = спавнер заполненных ящиков
+    .suffix = малоценный
+    .desc = { "" }
+ent-LootSpawnerRandomCrateEngineering = спавнер случайных инженерных ящиков
+ent-LootSpawnerRandomCrateSecurity = спавнер случайных ящиков СБ
+ent-LootSpawnerRandomLockbox = спавнер случайных запираемых ящиков
+    .suffix = 90%
+    .desc = { "" }

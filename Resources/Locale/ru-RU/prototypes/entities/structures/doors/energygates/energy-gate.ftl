@@ -1,0 +1,11 @@
+ent-EnergyGate = энергетические ворота
+    .desc = Продвинутые ворота, пропускающие только в одну сторону и не позволяющие проскочить следом.
+ent-EnergyGateGenpopEnter = { ent-EnergyGate }
+    .desc = { ent-EnergyGate.desc }
+    .suffix = вход в общий блок
+ent-EnergyGateGenpopLeave = { ent-EnergyGate }
+    .desc = { ent-EnergyGate.desc }
+    .suffix = выход из общего блока
+ent-EnergyGateAirtight = герметичные энергетические ворота
+    .desc = { ent-EnergyGate.desc }
+    .suffix = герметичные

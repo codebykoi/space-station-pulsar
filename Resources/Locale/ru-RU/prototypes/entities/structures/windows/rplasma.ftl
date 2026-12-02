@@ -1,0 +1,10 @@
+ent-ReinforcedPlasmaWindow = укреплённое плазменное окно
+    .desc = { ent-BaseWindowStructure.desc }
+ent-PlasmaReinforcedWindowDirectional = направленное укреплённое плазменное окно
+    .desc = { ent-BaseWindowStructureDirectional.desc }
+ent-PlasmaReinforcedWindowDirectionalCorner = { ent-PlasmaReinforcedWindowDirectional }
+    .desc = { ent-BaseWindowStructureDirectional.desc }
+    .suffix = угловое
+ent-ReinforcedPlasmaWindowDiagonal = { ent-ReinforcedPlasmaWindow }
+    .desc = { ent-BaseWindowStructure.desc }
+    .suffix = диагональное

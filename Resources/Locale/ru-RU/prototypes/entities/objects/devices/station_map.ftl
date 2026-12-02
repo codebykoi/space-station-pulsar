@@ -1,0 +1,17 @@
+ent-BaseHandheldStationMap = карта станции
+    .desc = Отображает данные текущей станции.
+ent-HandheldStationMap = { ent-BaseHandheldStationMap }
+    .desc = { ent-BaseHandheldStationMap.desc }
+    .suffix = портативная
+ent-HandheldStationMapEmpty = { ent-BaseHandheldStationMap }
+    .desc = { ent-BaseHandheldStationMap.desc }
+    .suffix = портативная, пустая
+ent-HandheldStationMapUnpowered = { ent-BaseHandheldStationMap }
+    .desc = { ent-BaseHandheldStationMap.desc }
+    .suffix = портативная, с постоянным питанием
+ent-HandheldStationMapStatic = { ent-BaseHandheldStationMap }
+    .desc = { ent-BaseHandheldStationMap.desc }
+    .suffix = портативная, работает вне станции
+ent-HandheldStationMapNukeops = карта целевой станции
+    .desc = Отображает данные целевой станции.
+    .suffix = портативная, ЯО

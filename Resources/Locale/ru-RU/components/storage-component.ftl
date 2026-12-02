@@ -1,0 +1,13 @@
+comp-storage-no-item-size = Н/Д
+comp-storage-cant-insert = Нельзя вставить.
+comp-storage-too-big = Слишком большое!
+comp-storage-insufficient-capacity = Нет места!
+comp-storage-invalid-container = Это сюда не влезет!
+comp-storage-anchored-failure = Нельзя вставить закреплённый предмет.
+comp-storage-cant-drop = Вы не можете отпустить { $entity }!
+comp-storage-window-title = Хранилище
+comp-storage-window-weight = { $weight }/{ $maxWeight }, макс. размер: {$size}
+comp-storage-window-slots = Ячейки: { $itemCount }/{ $maxCount }, макс. размер: {$size}
+comp-storage-window-dummy = Заглушка
+comp-storage-verb-open-storage = Открыть хранилище
+comp-storage-verb-close-storage = Закрыть хранилище

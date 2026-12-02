@@ -1,0 +1,15 @@
+advertisement-cigs-1 = Космические сигареты — вкус, каким он и должен быть.
+advertisement-cigs-2 = Лучше тулбоксом в драку, чем сменить марку!
+advertisement-cigs-3 = Кури!
+advertisement-cigs-4 = Не верьте отчётам — курите сегодня!
+advertisement-cigs-5 = Скорее всего, не так уж и вредно!
+advertisement-cigs-6 = Не верьте учёным!
+advertisement-cigs-7 = Это же полезно!
+advertisement-cigs-8 = Не бросай — покупай ещё!
+advertisement-cigs-9 = Никотиновый рай.
+advertisement-cigs-10 = Лучшие сигареты с 2150 года.
+advertisement-cigs-11 = Сигареты, отмеченные наградами.
+advertisement-cigs-12 = Поможем снять напряжение после работы!
+thankyou-cigs-1 = Купил — теперь кури!
+thankyou-cigs-2 = Скорее всего, вы не пожалеете!
+thankyou-cigs-3 = Вы станете зависимым в два счёта!

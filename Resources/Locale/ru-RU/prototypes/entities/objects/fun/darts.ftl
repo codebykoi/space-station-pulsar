@@ -1,0 +1,17 @@
+ent-Dart = дротик
+    .desc = Лёгкий метательный дротик для игры в дартс. Берегите глаза!
+ent-SolutionDart = { ent-Solution }
+ent-DartBlue = { ent-Dart }
+    .desc = { ent-Dart.desc }
+ent-DartPurple = { ent-Dart }
+    .desc = { ent-Dart.desc }
+ent-DartYellow = { ent-Dart }
+    .desc = { ent-Dart.desc }
+ent-HypoDart = { ent-Dart }
+    .desc = { ent-Dart.desc }
+    .suffix = гиподермический
+ent-TargetDarts = мишень для дартса
+    .desc = Мишень для игры в дартс.
+ent-HypoDartBox = коробка с гиподермическим дротиком
+    .desc = Небольшая коробка с гиподермическим дротиком. Упаковка распадается при вскрытии, не оставляя следов.
+    .suffix = гиподермический дротик

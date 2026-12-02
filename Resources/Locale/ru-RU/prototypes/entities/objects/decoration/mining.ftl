@@ -1,0 +1,12 @@
+ent-WoodenSign = деревянный указатель
+    .desc = Он куда-то указывает.
+ent-WoodenSignRight = { ent-WoodenSign }
+    .desc = { ent-WoodenSign.desc }
+ent-WoodenSupport = деревянная опора
+    .desc = Повышает вашу уверенность, что камень не упадёт вам на голову.
+ent-WoodenSupportBeam = деревянная опорная балка
+    .desc = Пара деревянных балок: поддержат, но не перегородят путь.
+ent-WoodenSupportWall = деревянная опорная стена
+    .desc = Старая гнилая стена.
+ent-WoodenSupportWallBroken = сломанная деревянная опорная стена
+    .desc = Сломанная, никудышная, дрянная старая гнилая стена.

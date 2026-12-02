@@ -1,0 +1,16 @@
+ent-PackPaperRolling = пачка бумаги для самокруток
+    .desc = Пачка тонких листков бумаги, из которых получаются отличные самокрутки.
+ent-PackPaperRollingFilters = пачка бумаги для самокруток с фильтрами
+    .desc = Пачка фильтров и тонких листков бумаги для отличных самокруток.
+ent-PaperRolling = бумага для самокруток
+    .desc = Тонкий листок бумаги, из которого получается отличная самокрутка.
+    .suffix = полная
+ent-PaperRolling1 = { ent-PaperRolling }
+    .desc = { ent-PaperRolling.desc }
+    .suffix = одна
+ent-CigaretteFilter = сигаретный фильтр
+    .desc = Полоска плотной бумаги, используемая как фильтр для самокруток.
+    .suffix = полный
+ent-CigaretteFilter1 = { ent-CigaretteFilter }
+    .desc = { ent-CigaretteFilter.desc }
+    .suffix = один

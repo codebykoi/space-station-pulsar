@@ -1,0 +1,16 @@
+ent-WeaponTetherGun = пистолет-захват
+    .desc = Управляет гравитацией вокруг объектов, чтобы метать их на высокой скорости.
+ent-WeaponTetherGunEmpty = { ent-WeaponTetherGun }
+    .desc = { ent-WeaponTetherGun.desc }
+    .suffix = без батареи
+ent-WeaponForceGun = силовой пистолет
+    .desc = Управляет гравитацией вокруг объектов, чтобы метать их на высокой скорости.
+ent-WeaponForceGunEmpty = { ent-WeaponForceGun }
+    .desc = { ent-WeaponForceGun.desc }
+    .suffix = без батареи
+ent-WeaponTetherGunAdmin = пистолет-захват
+    .desc = Управляет гравитацией вокруг объектов, чтобы метать их на высокой скорости.
+    .suffix = адмем
+ent-WeaponForceGunAdmin = пушка силы
+    .desc = Манипулирует гравитацией вокруг объектов, разгоняя их до высоких скоростей.
+    .suffix = Адмем

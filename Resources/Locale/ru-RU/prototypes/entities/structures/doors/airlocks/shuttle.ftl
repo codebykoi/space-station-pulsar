@@ -1,0 +1,15 @@
+ent-AirlockShuttle = стыковочный шлюз
+    .desc = Необходим для соединения двух космических аппаратов.
+ent-AirlockGlassShuttle = стеклянный стыковочный шлюз
+    .desc = { ent-AirlockShuttle.desc }
+ent-AirlockShuttleAssembly = каркас стыковочного шлюза
+    .desc = Незавершённая конструкция, необходимая для соединения двух космических аппаратов.
+ent-AirlockGlassShuttleSyndicate = { ent-AirlockGlassShuttle }
+    .desc = { ent-AirlockShuttle.desc }
+    .suffix = Синдиката
+ent-AirlockShuttleSyndicate = { ent-AirlockShuttle }
+    .desc = { ent-AirlockShuttle.desc }
+    .suffix = Синдиката
+ent-AirlockShuttleXenoborg = мехадермальный стыковочный шлюз
+    .desc = { ent-AirlockShuttle.desc }
+    .suffix = ксеноборга

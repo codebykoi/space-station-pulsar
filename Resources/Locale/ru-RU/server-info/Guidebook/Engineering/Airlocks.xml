@@ -1,0 +1,137 @@
+<Document>
+  # Шлюзы
+  Шлюзы используются для контроля доступа в различные зоны станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+  </Box>
+
+  Шлюз можно открыть с помощью [color=yellow][bold][keybind="Use"][/bold][/color] с пустой рукой, [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] если руки заняты, или просто врезавшись в шлюз.
+
+  Шлюз откроется, только если у вас есть ID-карта с нужным уровнем доступа.
+  ID-карта должна быть у вас в руке или в слоте ID.
+  Если у вас несколько ID-карт, шлюз проверит их все при попытке открытия.
+  То же самое касается ID-карт в КПК.
+
+  Требуемый для открытия двери уровень доступа можно изменить с помощью конфигуратора доступа или применив мультитул к электронике шлюза (для этого дверь придётся разобрать).
+
+  <Box>
+    <GuideEntityEmbed Entity="AccessConfigurator" Caption=""/>
+    <GuideEntityEmbed Entity="Multitool" Caption=""/>
+    <GuideEntityEmbed Entity="DoorElectronics" Caption=""/>
+  </Box>
+
+  Шлюзы блокируют поток газа, поэтому их можно использовать для герметизации участков в случае [textlink="разгерметизации" link="Spacing"] или [textlink="пожара." link="Fires"]
+  Кроме того, они накапливают газ на своей клетке даже в закрытом состоянии, так что будьте осторожны, открывая их во время или после утечки газа.
+
+  ## Болтирование и аварийный доступ
+  Шлюзы можно заболтировать, чтобы их нельзя было открыть или отжать вручную. При этом на верхней части двери загораются красные огни.
+
+  Шлюзам также можно включить аварийный доступ. В этом режиме любой может открыть шлюз независимо от уровня доступа. При этом на верхней части двери мигают жёлтые огни.
+
+  ## Дистанционное управление
+  Шлюзами можно управлять дистанционно — как с помощью ИИ станции, так и с помощью пульта от дверей.
+  <Box>
+    <GuideEntityEmbed Entity="PlayerStationAiEmpty" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]ИИ станции, обладающий дистанционным управлением всеми шлюзами[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="DoorRemoteEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteCommand" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteMedical" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteService" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteSecurity" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteResearch" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Бесценные пульты от дверей. С безлимитной энергией...[italic][/color]
+  </Box>
+
+
+  Главы отделов обычно получают пульты от дверей своего отдела.
+
+  С их помощью они могут открывать, закрывать и болтировать двери, а также включать аварийный доступ.
+
+  ## Связывание
+  Шлюзы можно связывать с другими устройствами с помощью системы [textlink="связывания" link="Networking"].
+  Это позволяет правильно настраивать шлюзы, ведущие в космос, или связывать несколько шлюзов между собой.
+
+  ## Оформление
+  Шлюзы бывают разных стилей, соответствующих отделам станции. Стиль отдела обычно отражает требуемый уровень доступа.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargo" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommand" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScience" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurity" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargoGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommandGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineeringGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedicalGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScienceGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurityGlass" Caption=""/>
+  </Box>
+
+  Шлюзы можно перекрасить с помощью краскопульта.
+  <Box>
+    <GuideEntityEmbed Entity="SprayPainter" Caption=""/>
+  </Box>
+
+  ## Проводка
+  Под панелью техобслуживания шлюза находится внутренняя проводка; открыть панель можно отвёрткой.
+  Каждый провод отвечает за какую-либо функцию шлюза.
+  Импульс, перерезание или восстановление провода по-разному влияют на шлюз.
+
+  Лампочки рядом с проводами показывают состояние провода:
+  - Ровный свет означает, что система работает нормально.
+  - Мигающий свет означает, что система неисправна. Она либо не работает, либо ведёт себя не так, как задумано.
+  - Отсутствие света означает, что система обесточена.
+
+  Ниже приведён список проводов и их функций:
+
+  [color=#a4885c]Провод болтов (BOLT)[/color]
+  - [color=yellow]Подать импульс[/color]: ставит дверь на болты или снимает их.
+  - [color=red]Перерезать провод[/color]: ставит дверь на болты.
+  - [color=green]Восстановить провод[/color]: ничего не делает.
+
+  [color=#a4885c]Провод питания (POWR)[/color]
+  - [color=yellow]Подать импульс[/color]: на короткое время обесточивает дверь.
+  - [color=red]Перерезать провод[/color]: обесточивает дверь, если перерезаны оба провода питания, либо вызывает короткое замыкание, если перерезан только один, — бьёт током всех, на ком нет изолирующих перчаток.
+  - [color=green]Восстановить провод[/color]: возвращает двери питание, если перерезаны оба провода питания, либо прекращает короткое замыкание, если перерезан только один.
+
+  [color=#a4885c]Провод журнала (LOG)[/color]
+  - [color=yellow]Подать импульс[/color]: временно отключает ведение журнала двери.
+  - [color=red]Перерезать провод[/color]: отключает ведение журнала двери.
+  - [color=green]Восстановить провод[/color]: снова включает ведение журнала двери.
+
+  [color=#a4885c]Лампа болтов (BLIT)[/color]
+  - [color=yellow]Подать импульс[/color]: временно отключает систему или снова включает её.
+  - [color=red]Перерезать провод[/color]: не даёт лампе болтов загораться, а ведь именно она сообщает, стоит ли дверь на болтах.
+  - [color=green]Восстановить провод[/color]: снова включает систему.
+
+  [color=#a4885c]Лампа таймера (TIMR)[/color]
+  - [color=yellow]Подать импульс[/color]: временно сокращает таймер двери.
+  - [color=red]Перерезать провод[/color]: отключает таймер. Дверь закроется, как только это станет безопасно.
+  - [color=green]Восстановить провод[/color]: снова включает таймер.
+
+  [color=#a4885c]Лампа безопасности (SAFE)[/color]
+  - [color=yellow]Подать импульс[/color]: временно отключает систему безопасности.
+  - [color=red]Перерезать провод[/color]: отключает систему безопасности. Дверь закроется, даже если что-то ей мешает.
+  - [color=green]Восстановить провод[/color]: снова включает систему безопасности.
+
+  [color=#a4885c]Лампа доступа ИИ (AIA)[/color]
+  - [color=yellow]Подать импульс[/color]: ничего не делает.
+  - [color=red]Перерезать провод[/color]: отключает доступ ИИ. ИИ больше не может управлять дверью.
+  - [color=green]Восстановить провод[/color]: снова включает доступ ИИ.
+
+</Document>

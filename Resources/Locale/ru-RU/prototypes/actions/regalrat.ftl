@@ -1,0 +1,12 @@
+ent-ActionRatKingRaiseArmy = Собрать армию
+    .desc = Потратьте часть голода, чтобы призвать крысу-союзника себе на защиту.
+ent-ActionRatKingDomain = Владения Крысиного короля
+    .desc = Потратьте часть голода, чтобы выпустить в воздух облако аммиака.
+ent-ActionRatKingOrderStay = Стоять
+    .desc = Прикажите армии стоять на месте.
+ent-ActionRatKingOrderFollow = За мной
+    .desc = Прикажите армии следовать за вами.
+ent-ActionRatKingOrderCheeseEm = Фас!
+    .desc = Прикажите армии атаковать того, на кого вы укажете.
+ent-ActionRatKingOrderLoose = Вольно
+    .desc = Прикажите армии действовать по своему усмотрению.

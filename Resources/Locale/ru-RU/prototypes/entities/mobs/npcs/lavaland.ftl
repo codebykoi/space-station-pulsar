@@ -1,0 +1,15 @@
+ent-MobWatcherBase = наблюдатель
+    .desc = Кажется, будто он смотрит прямо сквозь тебя.
+    .suffix = { ent-SimpleSpaceMobBase.suffix }
+ent-MobWatcherLavaland = { ent-MobWatcherBase }
+    .desc = { ent-MobWatcherBase.desc }
+    .suffix = { ent-SimpleSpaceMobBase.suffix }
+ent-MobWatcherIcewing = ледокрылый наблюдатель
+    .desc = { ent-MobWatcherBase.desc }
+    .suffix = { ent-SimpleSpaceMobBase.suffix }
+ent-MobWatcherMagmawing = магмокрылый наблюдатель
+    .desc = { ent-MobWatcherBase.desc }
+    .suffix = { ent-SimpleSpaceMobBase.suffix }
+ent-MobWatcherPride = радужный наблюдатель
+    .desc = Этот редкий подвид появляется только в июне.
+    .suffix = Адмем

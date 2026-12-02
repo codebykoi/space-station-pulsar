@@ -1,0 +1,15 @@
+ent-SignalButtonExt1 = наружная кнопка 1
+    .desc = { ent-SignalButton.desc }
+    .suffix = автолинк, внешн. 1
+ent-SignalButtonExt2 = наружная кнопка 2
+    .desc = { ent-SignalButton.desc }
+    .suffix = автолинк, внешн. 2
+ent-SignalButtonExt3 = наружная кнопка 3
+    .desc = { ent-SignalButton.desc }
+    .suffix = автолинк, внешн. 3
+ent-SignalButtonBridge = кнопка окон мостика
+    .desc = { ent-SignalButton.desc }
+    .suffix = автолинк, мостик
+ent-SignalButtonWindows = кнопка наружных окон
+    .desc = { ent-SignalButton.desc }
+    .suffix = автолинк, окна

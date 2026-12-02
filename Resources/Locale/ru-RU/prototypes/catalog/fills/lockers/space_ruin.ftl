@@ -1,0 +1,9 @@
+ent-LockerOldAISat = шкаф
+    .desc = { ent-LockerSyndicate.desc }
+    .suffix = скафандры NTSRA
+ent-LockerSyndicateShipGearBasic = { ent-LockerSyndicate }
+    .desc = { ent-LockerSyndicate.desc }
+    .suffix = базовое корабельное снаряжение, случайное
+ent-LockerSyndicateShipGearBasicChameleonKit = { ent-LockerSyndicate }
+    .desc = { ent-LockerSyndicate.desc }
+    .suffix = базовое корабельное снаряжение, случайное, набор «Хамелеон»

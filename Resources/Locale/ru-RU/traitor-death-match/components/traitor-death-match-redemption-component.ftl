@@ -1,0 +1,11 @@
+traitor-death-match-redemption-component-interact-using-main-message = Машина жужжит и показывает: {$secondMessage}
+traitor-death-match-redemption-component-interact-using-no-mind-message = "ОШИБКА АУТЕНТИФИКАЦИИ (0045)"
+traitor-death-match-redemption-component-interact-using-no-user-mind-message = "ОШИБКА АУТЕНТИФИКАЦИИ (0052)"
+traitor-death-match-redemption-component-interact-using-no-pda-message = ПРЕДОСТАВЛЕННЫЙ КПК НЕ ЯВЛЯЕТСЯ КПК (0058)"
+traitor-death-match-redemption-component-interact-using-no-pda-owner-message = "У ПРЕДОСТАВЛЕННОГО КПК НЕТ ВЛАДЕЛЬЦА (0064)"
+traitor-death-match-redemption-component-interact-using-pda-different-user-message = "ПРЕДОСТАВЛЕННЫЙ КПК ПРИНАДЛЕЖИТ ПОЛЬЗОВАТЕЛЮ (0070)"
+traitor-death-match-redemption-component-interact-using-no-pda-in-pocket-message = "В КАРМАНЕ ДЛЯ ID-КАРТЫ НЕТ КПК ПОЛЬЗОВАТЕЛЯ (0083)"
+traitor-death-match-redemption-component-interact-using-tampering-detected = "ОБНАРУЖЕНО ВМЕШАТЕЛЬСТВО (0101)"
+traitor-death-match-redemption-component-interact-using-user-no-uplink-account-message = "У КПК ПОЛЬЗОВАТЕЛЯ НЕТ АККАУНТА АПЛИНКА (0102)"
+traitor-death-match-redemption-component-interact-using-victim-no-uplink-account-message = "У КПК ПОЛЬЗОВАТЕЛЯ НЕТ АККАУНТА АПЛИНКА (0108)"
+traitor-death-match-redemption-component-interact-using-success-message = Машина проигрывает весёлую мелодию и показывает: "УСПЕХ: ПЕРЕВЕДЕНО {$tcAmount} ТК"

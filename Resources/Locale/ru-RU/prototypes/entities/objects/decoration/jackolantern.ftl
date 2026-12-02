@@ -1,0 +1,16 @@
+ent-CarvedPumpkin = вырезанная тыква
+    .desc = Традиционное жутковатое украшение.
+ent-PumpkinLantern = тыква-фонарь
+    .desc = Вырезанная тыква, излучающая жутковатое свечение.
+ent-CarvedPumpkinSmall = { ent-CarvedPumpkin }
+    .desc = { ent-CarvedPumpkin.desc }
+    .suffix = маленькая
+ent-CarvedPumpkinLarge = { ent-CarvedPumpkin }
+    .desc = { ent-CarvedPumpkin.desc }
+    .suffix = большая
+ent-PumpkinLanternSmall = { ent-PumpkinLantern }
+    .desc = { ent-PumpkinLantern.desc }
+    .suffix = маленькая
+ent-PumpkinLanternLarge = { ent-PumpkinLantern }
+    .desc = { ent-PumpkinLantern.desc }
+    .suffix = большая

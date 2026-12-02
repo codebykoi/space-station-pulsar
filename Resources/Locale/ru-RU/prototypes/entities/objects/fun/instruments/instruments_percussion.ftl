@@ -1,0 +1,12 @@
+ent-GlockenspielInstrument = глокеншпиль
+    .desc = { ent-BaseHandheldInstrument.desc }
+ent-MusicBoxInstrument = музыкальная шкатулка
+    .desc = Игра на ней дарит чувство безопасности от жутких аниматроников.
+ent-XylophoneInstrument = ксилофон
+    .desc = Радужный глокеншпиль.
+ent-MicrophoneInstrument = микрофон
+    .desc = Идеально подходит, чтобы выпеть всю душу.
+ent-WoodblockInstrument = деревянный блок
+    .desc = Если слушать это достаточно долго, оно начнёт вбиваться вам в голову.
+ent-ReverseCymbalsInstrument = реверсные тарелки
+    .desc = По-моему, вы держите их задом наперёд?

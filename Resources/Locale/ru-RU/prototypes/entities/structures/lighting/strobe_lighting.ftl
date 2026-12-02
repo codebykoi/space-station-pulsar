@@ -1,0 +1,15 @@
+ent-AlwaysPoweredStrobeLight = стробоскоп
+    .desc = А?! Простите, я слышу только УИ-УУУ-УИ-УУУ!
+    .suffix = всегда под напряжением
+ent-PoweredStrobeLightEmpty = стробоскоп
+    .desc = А?! Простите, я слышу только УИ-УУУ-УИ-УУУ!
+    .suffix = пустой
+ent-PoweredStrobeLightPolice = { ent-PoweredStrobeLightEmpty }
+    .desc = { ent-PoweredStrobeLightEmpty.desc }
+    .suffix = пустой, полицейский
+ent-PoweredStrobeLightSiren = { ent-PoweredStrobeLightEmpty }
+    .desc = { ent-PoweredStrobeLightEmpty.desc }
+    .suffix = пустой, сирена
+ent-PoweredStrobeLightEpsilon = { ent-PoweredStrobeLightEmpty }
+    .desc = { ent-PoweredStrobeLightEmpty.desc }
+    .suffix = пустой, эпсилон

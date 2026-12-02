@@ -1,0 +1,11 @@
+ent-ExtinguisherCabinet = шкаф для огнетушителя
+    .desc = Небольшой настенный шкаф, предназначенный для хранения огнетушителя.
+ent-ExtinguisherCabinetOpen = { ent-ExtinguisherCabinet }
+    .desc = { ent-ExtinguisherCabinet.desc }
+    .suffix = открытый
+ent-ExtinguisherCabinetFilled = { ent-ExtinguisherCabinet }
+    .desc = { ent-ExtinguisherCabinet.desc }
+    .suffix = заполненный
+ent-ExtinguisherCabinetFilledOpen = { ent-ExtinguisherCabinet }
+    .desc = { ent-ExtinguisherCabinet.desc }
+    .suffix = заполненный, открытый

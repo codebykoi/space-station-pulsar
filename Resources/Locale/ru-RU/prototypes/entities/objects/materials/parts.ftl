@@ -1,0 +1,9 @@
+ent-PartRodMetal = металлический стержень
+    .desc = { ent-MaterialBase.desc }
+    .suffix = полный
+ent-PartRodMetal10 = металлический стержень
+    .desc = { ent-MaterialBase.desc }
+    .suffix = 10
+ent-PartRodMetal1 = металлический стержень
+    .desc = { ent-MaterialBase.desc }
+    .suffix = один

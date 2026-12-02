@@ -1,0 +1,17 @@
+ent-ReinforcementRadio = радио подкрепления Синдиката
+    .desc = Вызовите агента Синдиката сомнительного качества — мгновенно! Предоставляется только базовое снаряжение.
+ent-ReinforcementRadioSyndicate = радио подкрепления Синдиката
+    .desc = Вызовите агента Синдиката сомнительного качества — мгновенно!
+ent-ReinforcementRadioSyndicateNukeops = радио ядерного оперативника
+    .desc = Вызовите ядерного оперативника сомнительного качества — мгновенно! Предоставляется базовое снаряжение нюкера.
+    .suffix = нюкеры
+ent-ReinforcementRadioSyndicateAncestor = радио подкрепления генетического предка Синдиката
+    .desc = Вызывает специально обученного предка на ваш выбор вам в помощь.
+ent-ReinforcementRadioSyndicateAncestorNukeops = { ent-ReinforcementRadioSyndicateAncestor }
+    .desc = { ent-ReinforcementRadioSyndicateAncestor.desc }
+    .suffix = нюкеры
+ent-ReinforcementRadioSyndicateSyndiCat = радио подкрепления «Синдикот»
+    .desc = Вызывает верно обученного кота с микробомбой вам в помощь.
+ent-ReinforcementRadioSyndicateCyborgAssault = радио подкрепления штурмового киборга Синдиката
+    .desc = Вызовите хорошо вооружённого штурмового киборга — мгновенно!
+    .suffix = нюкеры

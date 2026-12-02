@@ -1,0 +1,10 @@
+ent-StatusEffectSlowdown = замедление
+ent-StatusEffectSpeed = ускорение
+ent-ReagentSpeedStatusEffect = ускорение от реагента
+ent-VomitingSlowdownStatusEffect = замедление от рвоты
+ent-TaserSlowdownStatusEffect = замедление от тазера
+ent-FlashSlowdownStatusEffect = замедление от вспышки
+ent-StatusEffectStaminaLow = низкая выносливость
+ent-StatusEffectFriction = трение
+ent-StatusEffectStunned = оглушение
+ent-StatusEffectKnockdown = сбивание с ног

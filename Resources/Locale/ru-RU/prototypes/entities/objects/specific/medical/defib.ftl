@@ -1,0 +1,14 @@
+ent-BaseDefibrillator = дефибриллятор
+    .desc = РАЗРЯД! Ззззат!
+ent-Defibrillator = { ent-BaseDefibrillator }
+    .desc = { ent-BaseDefibrillator.desc }
+ent-DefibrillatorEmpty = { ent-BaseDefibrillator }
+    .desc = { ent-BaseDefibrillator.desc }
+    .suffix = пустой
+ent-DefibrillatorOneHandedUnpowered = { ent-BaseDefibrillator }
+    .desc = { ent-BaseDefibrillator.desc }
+    .suffix = одноручный, всегда с питанием
+ent-DefibrillatorCompact = компактный дефибриллятор
+    .desc = Теперь в забавном мини-формате!
+ent-DefibrillatorSyndicate = дефибриллятор Интердайн
+    .desc = Заодно сойдёт как оружие самообороны против тайдеров, склонных к военным преступлениям.

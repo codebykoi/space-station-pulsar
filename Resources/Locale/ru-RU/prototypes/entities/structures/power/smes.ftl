@@ -1,0 +1,14 @@
+ent-BaseSMES = СМЕС
+    .desc = Сверхпроводящий магнитный накопитель энергии (СМЕС) большой ёмкости.
+ent-SMESBasic = { ent-BaseSMES }
+    .desc = { ent-BaseSMES.desc }
+    .suffix = базовый, 8 МДж
+ent-SMESBasicEmpty = { ent-BaseSMES }
+    .desc = { ent-BaseSMES.desc }
+    .suffix = пустой
+ent-SMESAdvanced = продвинутый СМЕС
+    .desc = Сверхпроводящий магнитный накопитель энергии (СМЕС) ещё большей ёмкости.
+    .suffix = продвинутый, 16 МДж
+ent-SMESAdvancedEmpty = { ent-SMESAdvanced }
+    .desc = { ent-SMESAdvanced.desc }
+    .suffix = пустой

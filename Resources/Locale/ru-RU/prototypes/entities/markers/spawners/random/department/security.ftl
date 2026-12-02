@@ -1,0 +1,15 @@
+ent-LootSpawnerSecurityBasic = спавнер лута СБ
+    .suffix = снаряжение, простое
+    .desc = { "" }
+ent-LootSpawnerSecurity = спавнер лута СБ
+    .suffix = снаряжение, улучшенное
+    .desc = { "" }
+ent-LootSpawnerArmory = спавнер лута оружейной
+    .suffix = оружие, броня
+    .desc = { "" }
+ent-LootSpawnerArmoryGunsOnly = спавнер лута оружейной
+    .suffix = оружие
+    .desc = { "" }
+ent-LootSpawnerArmoryArmorOnly = спавнер лута оружейной
+    .suffix = броня
+    .desc = { "" }

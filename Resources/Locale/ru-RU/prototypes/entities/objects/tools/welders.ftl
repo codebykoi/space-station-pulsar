@@ -1,0 +1,17 @@
+ent-Welder = сварочный аппарат
+    .desc = Плавит всё, что угодно, пока есть топливо. Не забывайте про защиту глаз!
+ent-SolutionToolWelder = { ent-Solution }
+ent-WelderIndustrial = промышленный сварочный аппарат
+    .desc = Промышленный сварочный аппарат с более чем удвоенным запасом топлива.
+ent-SolutionToolWelderIndsutrial = { ent-Solution }
+ent-WelderIndustrialAdvanced = продвинутый промышленный сварочный аппарат
+    .desc = Продвинутый промышленный сварочный аппарат с более чем удвоенным запасом топлива и более горячим пламенем.
+ent-WelderExperimental = экспериментальный сварочный аппарат
+    .desc = Экспериментальный сварочный аппарат, способный самостоятельно вырабатывать топливо и менее вредный для глаз.
+ent-SolutionToolWelderExperimental = { ent-Solution }
+ent-WelderMini = аварийный сварочный аппарат
+    .desc = Миниатюрный сварочный аппарат для использования в аварийных ситуациях.
+ent-SolutionToolWelderMiniEmergency = { ent-Solution }
+ent-SolutionToolWelderMini = { ent-Solution }
+ent-RefuelingWelder = самозаправляющийся сварочный аппарат
+    .desc = Медленный сварочный аппарат, который со временем сам пополняет запас топлива.

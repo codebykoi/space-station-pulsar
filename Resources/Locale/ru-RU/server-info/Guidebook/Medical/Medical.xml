@@ -1,0 +1,32 @@
+<Document>
+# Медицинский отдел
+Сюда попадают те, кто пострадал, — и именно на здешних сотрудниках лежит задача поставить их на ноги.
+
+## Персонал
+Штат [color=#5b97bc]медотсека[/color] состоит из медицинских интернов, врачей, парамедиков и химиков. [color=#5b97bc]Медотсеком[/color] руководит главный врач.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineMedicalDoctor" Caption="Врач"/>
+    <GuideEntityEmbed Entity="ToyFigurineParamedic" Caption="Парамедик"/>
+    <GuideEntityEmbed Entity="ToyFigurineChemist" Caption="Химик"/>
+    <GuideEntityEmbed Entity="ToyFigurineChiefMedicalOfficer" Caption="ГВ"/>
+  </Box>
+  
+На данный момент в медотсеке есть два разных направления помощи:
+
+## Медицинское лечение
+  <Box>
+    <GuideEntityEmbed Entity="Brutepack"/>
+    <GuideEntityEmbed Entity="Bloodpack"/>
+    <GuideEntityEmbed Entity="Ointment"/>
+    <GuideEntityEmbed Entity="Gauze"/>
+    <GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
+  </Box>
+## Производство химикатов
+  <Box>
+    <GuideEntityEmbed Entity="ChemDispenser"/>
+    <GuideEntityEmbed Entity="LargeBeaker"/>
+    <GuideEntityEmbed Entity="PillCanister"/>
+    <GuideEntityEmbed Entity="ChemMaster"/>
+  </Box>
+</Document>

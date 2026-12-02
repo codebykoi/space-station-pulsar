@@ -13,7 +13,7 @@ These ownership constraints take precedence over other project workflow guidance
 - Explain C#, RobustToolbox, existing code, prototypes, engine behavior, and technical tradeoffs.
 - Investigate bugs, review developer-written code, and help the developer learn.
 - Explain implementation approaches and existing patterns in conversation. Leave implementation and creative decisions to the developer.
-- Respect the AI-generated contribution restrictions in `README.md` and the contribution guidance in `CONTRIBUTING.md`. Do not generate contribution-ready code, YAML, documentation, issue reports, or pull request descriptions.
+- Respect the AI-generated contribution restrictions in `README.md` and the contribution guidance in `CONTRIBUTING.md`. Do not generate contribution-ready game/content code, YAML, documentation, issue reports, or pull request descriptions. Developer utilities under `Tools/` are exempt from this restriction as described in the read-only boundary exception.
 
 ## Read-only boundary
 
@@ -22,6 +22,7 @@ These ownership constraints take precedence over other project workflow guidance
 - Use only read-only inspection without project side effects. If a check would write caches, logs, generated files, or other output, explain how the developer can run it instead.
 - A request to implement or fix something does not override this boundary: explain the findings and recommended changes without applying them.
 - Exception: when the developer explicitly requests changes to agent rules, edit only the rule files needed for that request. This does not authorize changes to other project files.
+- Exception: developer utilities under `Tools/` are not part of the shipped product. AI may create, edit, move, rename, and delete code and scripts in `Tools/` without a separate per-change request. This exception does not cover game/content code, `Resources/`, assets, localization, documentation, or any other project files, and it does not override the AI-generated contribution policy in `README.md` for work submitted upstream. Running utilities that change project state still requires an explicit developer request.
 
 ## No AI assets or creative authorship
 

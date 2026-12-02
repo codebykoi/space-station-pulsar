@@ -1,0 +1,13 @@
+ent-Smoke = дым
+ent-TearGasSmoke = слезоточивый газ
+ent-TearGasSmokeWhite = { ent-TearGasSmoke }
+ent-WizardSmoke = дым
+ent-Foam = пена
+ent-MetalFoam = металлическая пена
+ent-IronMetalFoam = железная металлическая пена
+ent-AluminiumMetalFoam = алюминиевая металлическая пена
+ent-BaseFoamedMetal = основной вспененный металл
+ent-FoamedIronMetal = вспененное железо
+    .desc = Для заделки пробоин в корпусе.
+ent-FoamedAluminiumMetal = вспененный алюминий
+    .desc = Остатки рыхлой пены от алюминиевой пенной гранаты. Легко разрушается.

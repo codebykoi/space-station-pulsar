@@ -1,0 +1,14 @@
+ent-ActionRevertPolymorph = Вернуть облик
+    .desc = Возвращает вас в исходную форму.
+ent-ActionRevertPolymorphConfirm = { ent-ActionRevertPolymorph }
+    .desc = { ent-ActionRevertPolymorph.desc }
+ent-ActionPolymorphWizardSpider = Превращение в паука
+    .desc = Превращает вас в паука.
+ent-ActionPolymorphWizardRod = Форма жезла
+    .desc = ДЗЫНЬ!
+ent-ActionPolymorphJaunt = Эфирный уход
+    .desc = Растворитесь в Эфирном плане, чтобы быстро сбежать!
+ent-ActionPolymorphJauntII = Эфирный уход II
+    .desc = Растворитесь в Эфирном плане, чтобы сбежать ещё быстрее!
+ent-ActionPolymorphJauntIII = Эфирный прыжок III
+    .desc = Ты вообще ещё осязаем?

@@ -1,0 +1,10 @@
+ent-ReinforcedUraniumWindow = укреплённое урановое окно
+    .desc = { ent-BaseWindowStructure.desc }
+ent-UraniumReinforcedWindowDirectional = направленное укреплённое урановое окно
+    .desc = { ent-BaseWindowStructureDirectional.desc }
+ent-UraniumReinforcedWindowDirectionalCorner = { ent-UraniumReinforcedWindowDirectional }
+    .desc = { ent-BaseWindowStructureDirectional.desc }
+    .suffix = угловое
+ent-ReinforcedUraniumWindowDiagonal = { ent-ReinforcedUraniumWindow }
+    .desc = { ent-BaseWindowStructure.desc }
+    .suffix = диагональное

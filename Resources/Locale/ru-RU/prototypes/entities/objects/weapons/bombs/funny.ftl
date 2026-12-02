@@ -1,0 +1,11 @@
+ent-HotPotato = горячая картошка
+    .desc = После активации вы уже не сможете выбросить эту бомбу с таймером — ударьте ею кого-нибудь другого, чтобы спастись! Не обожгите руки!
+ent-TrashBananaPeelExplosive = { ent-TrashBananaPeel }
+    .suffix = взрывная
+    .desc = { "" }
+ent-TrashBananaPeelExplosiveUnarmed = банан
+    .desc = С этим бананом что-то не так.
+    .suffix = незаряженный
+ent-SnapPopExplosive = { ent-SnapPop }
+    .desc = { ent-SnapPop.desc }
+    .suffix = взрывная

@@ -1,0 +1,16 @@
+ent-FoodPlate = большая тарелка
+    .desc = Большая тарелка, отлично подходит для хлеба.
+ent-FoodPlateTrash = разбитая тарелка
+    .desc = Разбитая тарелка. Бесполезна.
+ent-FoodPlateSmall = маленькая тарелка
+    .desc = Маленькая тарелка. Хрупкая.
+ent-FoodPlateSmallTrash = { ent-FoodPlateTrash }
+    .desc = { ent-FoodPlateTrash.desc }
+ent-FoodPlatePlastic = большая пластиковая тарелка
+    .desc = Большая синяя пластиковая тарелка, отлично подходит для торта ко дню рождения.
+ent-FoodPlateSmallPlastic = маленькая пластиковая тарелка
+    .desc = Синяя пластиковая тарелка, отлично подходит для кусочков торта ко дню рождения.
+ent-FoodPlateTin = форма для пирога
+    .desc = Дешёвая фольгированная форма для пирогов.
+ent-FoodPlateMuffinTin = форма для маффинов
+    .desc = Дешёвая фольгированная форма для маффинов.

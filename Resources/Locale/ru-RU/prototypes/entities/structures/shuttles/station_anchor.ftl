@@ -1,0 +1,12 @@
+ent-StationAnchorBase = станционный якорь
+    .desc = Не даёт станции сдвинуться с места.
+    .suffix = включён
+ent-StationAnchorIndestructible = { ent-StationAnchorBase }
+    .desc = { ent-StationAnchorBase.desc }
+    .suffix = неразрушимый, без питания
+ent-StationAnchor = { ent-StationAnchorBase }
+    .desc = { ent-StationAnchorBase.desc }
+    .suffix = { ent-StationAnchorBase.suffix }
+ent-StationAnchorOff = { ent-StationAnchorBase }
+    .desc = { ent-StationAnchorBase.desc }
+    .suffix = выключен

@@ -1,0 +1,12 @@
+ent-OrganBloodsucker =
+    .suffix = кровососа
+    .desc = { "" }
+ent-OrganBloodsuckerStomach = { ent-OrganBaseStomach }
+    .suffix = { ent-OrganBloodsucker.suffix }
+    .desc = { "" }
+ent-OrganBloodsuckerLiver = { ent-OrganBaseLiver }
+    .suffix = { ent-OrganBloodsucker.suffix }
+    .desc = { "" }
+ent-OrganBloodsuckerHeart = { ent-OrganBaseHeart }
+    .suffix = { ent-OrganBloodsucker.suffix }
+    .desc = { "" }

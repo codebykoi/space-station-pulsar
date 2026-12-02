@@ -1,0 +1,11 @@
+shuttle-timer-eta = Прибытие
+shuttle-timer-etd = Отправление
+shuttle-timer-shuttle-time = Время шаттла
+shuttle-timer-source-time = Время источника
+shuttle-timer-dest-time = Время назначения
+shuttle-timer-shuttle-map = Карта шаттла
+shuttle-timer-source-map = Карта источника
+shuttle-timer-dest-map = Карта назначения
+shuttle-timer-docked = Пристыкован
+shuttle-timer-bye = ПОКА!
+shuttle-timer-kill = УБИТЬ

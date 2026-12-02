@@ -1,0 +1,9 @@
+ent-AirSensorFreezerBase =
+    .suffix = атмосфера морозильника
+    .desc = { "" }
+ent-AirSensorFreezer = { ent-AirSensor }
+    .desc = { ent-AirSensor.desc }
+    .suffix = { ent-AirSensorFreezerBase.suffix }
+ent-AirAlarmFreezer = { ent-AirAlarm }
+    .desc = { ent-AirAlarm.desc }
+    .suffix = атмосфера морозильника, авторежим отключён

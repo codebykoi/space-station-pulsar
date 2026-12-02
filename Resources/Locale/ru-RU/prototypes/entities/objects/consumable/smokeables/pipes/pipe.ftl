@@ -1,0 +1,11 @@
+ent-SmokingPipe = трубка
+    .desc = Точь-в-точь как дедушка куривал.
+ent-SmokingPipeFilledTobacco = трубка
+    .desc = Точь-в-точь как дедушка куривал.
+    .suffix = с табаком
+ent-SmokingPipeFilledCannabis = трубка
+    .desc = Точь-в-точь как дедушка куривал.
+    .suffix = с коноплёй
+ent-SmokingPipeFilledCannabisRainbow = трубка
+    .desc = Точь-в-точь как дедушка куривал.
+    .suffix = с радужной коноплёй

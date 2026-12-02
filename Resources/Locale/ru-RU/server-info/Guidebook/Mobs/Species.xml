@@ -1,0 +1,20 @@
+<Document>
+  # Расы
+
+  Нанотрейзен нанимает множество разумных видов.
+
+  <Box>
+    <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Арахнид"/>
+    <GuideEntityEmbed Entity="AppearanceDiona" Caption="Диона"/>
+    <GuideEntityEmbed Entity="AppearanceDwarf" Caption="Дворф"/>
+    <GuideEntityEmbed Entity="AppearanceHuman" Caption="Человек"/>
+    <GuideEntityEmbed Entity="AppearanceMoth" Caption="Ниан"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Унатх"/>
+    <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Слаймолюд"/>
+    <GuideEntityEmbed Entity="AppearanceVox" Caption="Вокс"/>
+    <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Вульпканин"/>
+  </Box>
+
+</Document>

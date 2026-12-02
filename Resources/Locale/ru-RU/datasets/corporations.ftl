@@ -1,0 +1,9 @@
+traitor-corporations-dataset-1 = Сайберсан Индастриз
+traitor-corporations-dataset-2 = Мародёры Горлекс
+traitor-corporations-dataset-3 = МИ13
+traitor-corporations-dataset-4 = Тигриный кооператив
+traitor-corporations-dataset-5 = С.Е.Л.Ф.
+traitor-corporations-dataset-6 = Консорциум по правам животных
+traitor-corporations-dataset-7 = Корпорация «Донк»
+traitor-corporations-dataset-8 = Корпорация «Ваффл»
+traitor-corporations-dataset-9 = Интердайн Фармасьютикс

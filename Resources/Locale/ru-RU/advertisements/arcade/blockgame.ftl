@@ -1,0 +1,26 @@
+advertisement-block-game-1 = Юридически самостоятельна!
+advertisement-block-game-2 = Что за чёрт такой Т-спин?
+advertisement-block-game-3 = Эти блоки сами себя не уберут!
+advertisement-block-game-4 = Бип-буп! Бвуууп!
+advertisement-block-game-5 = Давай сыграем!
+advertisement-block-game-6 = Целых 6 цветов геймплея!
+advertisement-block-game-7 = Горячий 8-битный экшен!
+advertisement-block-game-8 = Блоки, блоки, блоки!
+advertisement-block-game-9 = Думаешь, ТЫ сможешь побить рекорд?
+advertisement-block-game-10 = «Блочная игра Нанотрейзен» — это то, чем «Тетрис» НЕ является!
+advertisement-block-game-11 = Теперь с бласт-процессингом!
+advertisement-block-game-12 = Наши юристы наготове!
+advertisement-block-game-13 = Аллилуйя, с неба сыплются блоки!
+
+thankyou-block-game-1 = Заходите сыграть ещё!
+thankyou-block-game-2 = Отличная игра!
+thankyou-block-game-3 = Ещё одну партию?
+thankyou-block-game-4 = Уже заканчиваете?
+thankyou-block-game-5 = Блоки будут скучать по вам.
+thankyou-block-game-6 = Спасибо, что играли!
+thankyou-block-game-7 = Заходите ещё!
+thankyou-block-game-8 = Бип-буп!
+thankyou-block-game-9 = На ещё одну игру время найдётся всегда!
+thankyou-block-game-10 = Не сдавайтесь!
+thankyou-block-game-11 = Блоков всегда будет больше!
+thankyou-block-game-12 = Блоки ждут вашего возвращения!

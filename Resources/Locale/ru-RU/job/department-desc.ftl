@@ -1,0 +1,12 @@
+department-Cargo-description = Добывайте и доставляйте полезные припасы для остальной станции.
+department-Civilian-description = Члены экипажа без официальной должности.
+department-Command-description = Управляйте экипажем и поддерживайте эффективность его работы.
+department-CentralCommand-description = Управляйте экипажем и поддерживайте эффективность его работы.
+department-Engineering-description = Обслуживайте и ремонтируйте станцию.
+department-Medical-description = Следите за здоровьем экипажа.
+department-Science-description = Исследуйте и разрабатывайте новые технологии для станции.
+department-Security-description = Защищайте станцию и поддерживайте порядок.
+department-Service-description = Обеспечивайте базовые физические и психологические потребности экипажа.
+department-Silicon-description = Выполняйте условия установленного вам набора законов.
+department-Task-Force-description = Выполняйте особые операции под руководством Центрального Командования.
+department-Specific-description = Должности, которые есть не на всех станциях.

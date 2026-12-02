@@ -1,0 +1,9 @@
+ent-ArcadeBase = аркадный автомат
+    .desc = Аркадный автомат.
+ent-SpaceVillainArcade = аркадный автомат «Космический злодей»
+    .desc = { ent-ArcadeBase.desc }
+ent-SpaceVillainArcadeFilled = { ent-SpaceVillainArcade }
+    .desc = { ent-ArcadeBase.desc }
+    .suffix = заполненный
+ent-BlockGameArcade = блок-игра НТ
+    .desc = Аркадный автомат со странно знакомой игрой.

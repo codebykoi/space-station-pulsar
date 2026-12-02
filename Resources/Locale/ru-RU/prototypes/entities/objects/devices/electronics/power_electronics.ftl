@@ -1,0 +1,15 @@
+ent-APCElectronics = электроника ЛКП
+    .desc = Микросхема, используемая при сборке ЛКП.
+    .suffix = { ent-BaseElectronics.suffix }
+ent-WallmountSubstationElectronics = электроника настенной подстанции
+    .desc = Микросхема для сборки настенной подстанции.
+    .suffix = { ent-BaseElectronics.suffix }
+ent-WallmountGeneratorElectronics = электроника настенного генератора
+    .desc = Микросхема для сборки настенного генератора.
+    .suffix = { ent-BaseElectronics.suffix }
+ent-WallmountGeneratorAPUElectronics = электроника настенного генератора ВСУ
+    .desc = Микросхема для сборки настенного генератора ВСУ.
+    .suffix = { ent-BaseElectronics.suffix }
+ent-SolarTrackerElectronics = электроника солнечного трекера
+    .desc = Продвинутая микросхема, отслеживающая ближайшую звезду.
+    .suffix = { ent-BaseElectronics.suffix }

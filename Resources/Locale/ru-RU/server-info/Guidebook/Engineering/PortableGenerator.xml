@@ -1,0 +1,47 @@
+<Document>
+  # Портативные генераторы
+
+  Портативные генераторы линейки «P.A.C.M.A.N.» служат для аварийного или резервного электроснабжения важных помещений, зон и даже целых отделов.
+  Они просты в установке и обслуживании и могут питать критически важные системы и участки при отключении энергии.
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
+  </Box>
+
+  # Младший
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="WeldingFuelTank" />
+  </Box>
+
+  J.R.P.A.C.M.A.N. можно найти по всей станции в технических тоннелях — он идеально подходит для самостоятельной установки экипажем при проблемах с электричеством.
+  Его мощность до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] достаточна для питания одной-двух комнат, что может оказаться бесценным в таком месте, как медотсек или химическая лаборатория медицинского отдела.
+
+  Установка до смешного проста: прикрутите его гаечным ключом над кабелем [color=green]LV[/color], залейте сварочного топлива и запустите.
+
+  Сварочное топливо — единственный вид топлива, который может использовать J.R.P.A.C.M.A.N.; его можно найти в баках со сварочным топливом по всей станции, обычно в технических зонах.
+
+  # Большие
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="SheetPlasma" />
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="SheetUranium" />
+  </Box>
+
+  P.A.C.M.A.N. и S.U.P.E.R.P.A.C.M.A.N. предназначены для инженерного отдела — на случай крупных отключений и для восполнения дефицита энергии.
+  Запуск крупных [textlink="двигателей" link="SingularityTeslaEngine"], питание отделов и так далее.
+
+  S.U.P.E.R.P.A.C.M.A.N. может похвастаться большей мощностью (до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color]) и более долгой работой на максимуме, но хуже справляется со снижением мощности до малых значений.
+
+  Они подключаются напрямую к [color=yellow]СН[/color] или [color=orange]ВН[/color] [textlink="силовым кабелям" link="VoltageNetworks"] и могут переключаться между ними для большей гибкости.
+
+  Генераторы С.У.П.Е.Р.П.А.К.М.А.Н. и П.А.К.М.А.Н. работают на урановых и плазменных листах соответственно.
+</Document>

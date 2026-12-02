@@ -1,0 +1,11 @@
+ent-BenchComfy = удобная скамья
+    .desc = Скамья с чрезвычайно удобной спинкой.
+ent-BenchColorfulComfy = { ent-BenchComfy }
+    .desc = Скамья с чрезвычайно удобной спинкой.
+    .suffix = одиночная. разноцветная
+ent-BenchRedComfy = { ent-BenchComfy }
+    .desc = { ent-BenchComfy.desc }
+    .suffix = одиночная. красная
+ent-BenchBlueComfy = { ent-BenchComfy }
+    .desc = { ent-BenchComfy.desc }
+    .suffix = одиночная. синяя

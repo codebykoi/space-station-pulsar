@@ -1,0 +1,17 @@
+ent-CableHV = кабель высокого напряжения
+    .desc = Оранжевый кабель высокого напряжения.
+ent-CableHVUncuttable = { ent-CableHV }
+    .desc = { ent-CableHV.desc }
+    .suffix = неперерезаемый
+ent-CableMV = кабель среднего напряжения
+    .desc = Кабель среднего напряжения.
+ent-CableMVUncuttable = { ent-CableMV }
+    .desc = { ent-CableMV.desc }
+    .suffix = неперерезаемый
+ent-CableApcExtension = кабель низкого напряжения
+    .desc = Кабель для подключения техники к ЛКП.
+ent-CableApcExtensionUncuttable = { ent-CableApcExtension }
+    .desc = { ent-CableApcExtension.desc }
+    .suffix = неперерезаемый
+ent-CableDet = детонирующий шнур
+    .desc = Спагетти для тех, кто ненавидит стены.

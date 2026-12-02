@@ -1,0 +1,15 @@
+ent-BaseFenceMetal = сетчатый забор
+    .desc = Металлическое ограждение, отгораживающее что-то, вероятно, очень важное.
+ent-FenceMetalBroken = сломанный сетчатый забор
+    .desc = Кто-то крепко разозлился на неодушевлённый предмет.
+ent-FenceMetalStraight = { ent-BaseFenceMetal }
+    .desc = { ent-BaseFenceMetal.desc }
+    .suffix = прямой
+ent-FenceMetalCorner = { ent-BaseFenceMetal }
+    .desc = { ent-BaseFenceMetal.desc }
+    .suffix = угловой
+ent-FenceMetalEnd = { ent-BaseFenceMetal }
+    .desc = { ent-BaseFenceMetal.desc }
+    .suffix = концевой
+ent-FenceMetalGate = ворота сетчатого забора
+    .desc = Можно было бы воспользоваться воротами вместо того, чтобы перелезать через забор... если ты, конечно, ТРУС.

@@ -1,0 +1,15 @@
+ent-FireAxeCabinetConstructed = шкаф для пожарного топора
+    .desc = На небольшой табличке написано «Только для экстренных случаев», а рядом — инструкция по безопасному обращению с топором. Ага, конечно.
+    .suffix = свободный доступ
+ent-FireAxeCabinet = шкаф для пожарного топора
+    .desc = На небольшой табличке написано «Только для экстренных случаев», а рядом — инструкция по безопасному обращению с топором. Ага, конечно.
+    .suffix = атмосферный
+ent-FireAxeCabinetOpen = { ent-FireAxeCabinet }
+    .desc = { ent-FireAxeCabinet.desc }
+    .suffix = открытый
+ent-FireAxeCabinetFilled = { ent-FireAxeCabinet }
+    .desc = { ent-FireAxeCabinet.desc }
+    .suffix = заполненный
+ent-FireAxeCabinetFilledOpen = { ent-FireAxeCabinet }
+    .desc = { ent-FireAxeCabinet.desc }
+    .suffix = заполненный, открытый

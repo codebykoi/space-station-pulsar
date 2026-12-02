@@ -1,0 +1,9 @@
+access-overrider-window-privileged-id = Привилегированная ID-карта:
+access-overrider-window-eject-button = Извлечь
+access-overrider-window-insert-button = Вставить
+access-overrider-window-target-label = Подключённое устройство:
+access-overrider-window-no-target = Нет подключённого устройства
+access-overrider-window-missing-privileges = Доступ к этому устройству нельзя изменить. Вставленной ID-карте не хватает следующих привилегий:
+access-overrider-window-missing-privileges-no-id = Доступ к этому устройству нельзя изменить. Не хватает следующих привилегий:
+access-overrider-cannot-modify-access = У вас недостаточно привилегий для изменения этого устройства!
+access-overrider-out-of-range = Подключённое устройство слишком далеко

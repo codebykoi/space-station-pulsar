@@ -1,0 +1,17 @@
+ent-MobLivingLight = светящийся человек
+    .desc = Слепящая фигура из чистого света, кажущаяся бесплотной.
+ent-MobLuminousPerson = { ent-MobLivingLight }
+    .desc = { ent-MobLivingLight.desc }
+ent-MobLuminousObject = светящийся объект
+    .desc = Небольшой светящийся объект, оставляющий ожоги на коже своим сиянием.
+ent-MobLuminousEntity = светящаяся сущность
+    .desc = Слепящая полупрозрачная сущность; её яркий глаз кажется опасным и обжигающим.
+ent-MobLuminousPersonSalvage = { ent-MobLivingLight }
+    .desc = { ent-MobLivingLight.desc }
+    .suffix = правила утилизации
+ent-MobLuminousObjectSalvage = { ent-MobLuminousObject }
+    .desc = { ent-MobLuminousObject.desc }
+    .suffix = правила утилизации
+ent-MobLuminousEntitySalvage = { ent-MobLuminousEntity }
+    .desc = { ent-MobLuminousEntity.desc }
+    .suffix = правила утилизации

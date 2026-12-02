@@ -1,0 +1,12 @@
+ent-FireExtinguisher = огнетушитель
+    .desc = Тушит пожары.
+ent-SolutionFireExtinguisher = { ent-Solution }
+ent-BorgFireExtinguisher = маневровый двигатель
+    .desc = Созданный на основе технологии огнетушителя, маневровый двигатель — это... ну да, это просто огнетушитель побольше.
+ent-SolutionFireExtinguisherLarge = { ent-Solution }
+ent-ExtinguisherSpray = струя огнетушителя
+ent-FireExtinguisherMini = карманный огнетушитель
+    .desc = Лёгкий и компактный огнетушитель в стеклопластиковом корпусе. Вмещает меньше воды, чем его старший брат.
+ent-SolutionFireExtinguisherMini = { ent-Solution }
+ent-SelfRechargingFireExtinguisher = самозаряжающийся огнетушитель
+    .desc = Тушит пожары. Медленно наполняется водой.

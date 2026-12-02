@@ -1,0 +1,75 @@
+<Document>
+  # Термомашины
+  Термомашины — это устройства, изменяющие температуру газов в [textlink="трубопроводной сети" link="PipeNetworks"] или в окружающей атмосфере.
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+  </Box>
+  Они необходимы для поддержания температуры газов в различных целях.
+
+  Все термомашины работают, используя [textlink="электроэнергию" link="Power"] для нагрева или охлаждения атмосферы.
+  Насколько сильно они нагревают/охлаждают атмосферу, напрямую зависит от количества потребляемой энергии.
+
+  У термомашин также есть коэффициент эффективности, который определяет, насколько сильно они могут нагреть или охладить атмосферу на единицу потребляемой энергии.
+
+  Чтобы не превысить целевое значение, термомашины снижают мощность нагрева/охлаждения по мере приближения к целевой температуре.
+  Однако они всё равно потребляют то же количество электроэнергии, даже в режиме простоя.
+
+  У всех термомашин допуск целевой температуры составляет [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color], то есть они прекращают нагрев или охлаждение, когда температура находится в пределах [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color] от целевой.
+
+  ## Космический обогреватель
+  Космический обогреватель — это портативный блок контроля температуры, который нагревает или охлаждает газ в атмосфере, с которой он контактирует.
+  Это простой и эффективный способ поддерживать температуру в помещении без необходимости строить трубопровод или другую систему.
+
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater"/>
+  </Box>
+
+  Их часто можно найти в атмосферном отделе, хотя соответствующую плату машины можно напечатать на принтере схем, обычно доступном в научном отделе.
+
+  Космический обогреватель может охлаждать до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MinTemperature"/] K[/color] и нагревать до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MaxTemperature"/] K[/color].
+
+  Также у него есть три уровня мощности, определяющие, насколько быстро он нагревает или охлаждает атмосферу.
+
+  Ботаники или учёные часто запрашивают их, чтобы поддерживать температуру своих растений или отдела.
+
+  ## Термомашины трубопровода (морозильник и нагреватель)
+  Термомашины трубопровода — это более мощные стационарные устройства контроля температуры, которые можно использовать для нагрева или охлаждения газа в [textlink="трубопроводе." link="PipeNetworks"]
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer"/>
+  </Box>
+
+  Они потребляют [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] энергии и могут нагревать или охлаждать газ в трубопроводе вплоть до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] или до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
+
+  Вы можете сменить режим термомашины, разобрав её и применив отвёртку к её печатной плате.
+  Плату можно напечатать на принтере схем, который обычно находится в Научном отделе.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="Screwdriver" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineHeaterMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+
+  </Box>
+
+  ## Термомашины из ада
+  Учёные могут исследовать более мощные термомашины, метко названные адскими нагревателями и морозильниками.
+  Эти машины гораздо мощнее своих стандартных аналогов, но и потребляют больше энергии.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireFreezer"/>
+  </Box>
+
+  Эти машины потребляют [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] энергии и могут нагревать или охлаждать газ в трубопроводе вплоть до [color=orange][protodata="GasThermoMachineHellfireHeater" comp="GasThermoMachine" member="MaxTemperature"/] К[/color] или до [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MinTemperature"/] К[/color].
+
+  Однако они также теряют [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="EnergyLeakPercentage" format="P0"/][/color] своей энергии в окружающую среду, соответственно нагревая или охлаждая открытую атмосферу.
+  Это может быть опасно при неправильном обращении.
+
+</Document>

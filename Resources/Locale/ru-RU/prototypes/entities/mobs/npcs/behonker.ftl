@@ -1,0 +1,15 @@
+ent-BaseMobBehonker = бехонкер
+    .desc = Парящая демоническая ипостась Хонкоматери.
+    .suffix = { ent-SimpleSpaceMobBase.suffix }
+ent-MobBehonkerPyro = { ent-BaseMobBehonker }
+    .desc = { ent-BaseMobBehonker.desc }
+    .suffix = пиро
+ent-MobBehonkerElectrical = { ent-BaseMobBehonker }
+    .desc = { ent-BaseMobBehonker.desc }
+    .suffix = электрический
+ent-MobBehonkerGrav = { ent-BaseMobBehonker }
+    .desc = { ent-BaseMobBehonker.desc }
+    .suffix = гравитационный
+ent-MobBehonkerIce = { ent-BaseMobBehonker }
+    .desc = { ent-BaseMobBehonker.desc }
+    .suffix = ледяной

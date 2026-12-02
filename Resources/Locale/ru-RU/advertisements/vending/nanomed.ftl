@@ -1,0 +1,9 @@
+advertisement-nanomed-1 = Иди спасай жизни!
+advertisement-nanomed-2 = Лучшие средства для вашего медотсека.
+advertisement-nanomed-3 = Только лучшие инструменты.
+advertisement-nanomed-4 = Натуральные химикаты!
+advertisement-nanomed-5 = Эти средства спасают жизни.
+advertisement-nanomed-6 = А вам не хочется?
+advertisement-nanomed-7 = Дзынь!
+advertisement-nanomed-8 = Смотрите не устройте людям передозировку!
+advertisement-nanomed-9 = Идите и устройте кому-нибудь передозировку!

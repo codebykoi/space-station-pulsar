@@ -1,0 +1,11 @@
+ent-MobSheepBase = базовая овца
+    .desc = Овца.
+ent-MobSheep = овца
+    .desc = Милый генетически модифицированный химический завод по производству молока и хлопка.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-SolutionWoolSheep = { ent-Solution }
+ent-SolutionUdderSheep = { ent-Solution }
+ent-MobSheepRainbow = радужная овца
+    .desc = Овца; эта, кажется... светится.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-SolutionWoolSheepRainbow = { ent-Solution }

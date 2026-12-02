@@ -1,0 +1,10 @@
+advertisement-dinnerware-1 = Ммм, всякая снедь!
+advertisement-dinnerware-2 = Еда и пищевые аксессуары.
+advertisement-dinnerware-3 = Забирайте тарелки!
+advertisement-dinnerware-4 = Любите вилки?
+advertisement-dinnerware-5 = Я люблю вилки.
+advertisement-dinnerware-6 = Ух, столовые приборы.
+advertisement-dinnerware-7 = Вам это, в общем-то, ни к чему...
+advertisement-dinnerware-8 = Берите, если хочется!
+advertisement-dinnerware-9 = Уж мензурки-то точно необходимы.
+advertisement-dinnerware-10 = ПОЧЕМУ КРУЖЕК СТОЛЬКО РАЗНОВИДНОСТЕЙ?

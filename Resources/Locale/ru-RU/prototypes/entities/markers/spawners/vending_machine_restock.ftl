@@ -1,0 +1,9 @@
+ent-SpawnVendingMachineRestockFoodDrink = Пополнение торгового автомата
+    .suffix = еда или напитки
+    .desc = { "" }
+ent-SpawnVendingMachineRestockFood = Пополнение торгового автомата
+    .suffix = еда
+    .desc = { "" }
+ent-SpawnVendingMachineRestockDrink = Пополнение торгового автомата
+    .suffix = напитки
+    .desc = { "" }

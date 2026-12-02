@@ -1,0 +1,16 @@
+ent-Incorporeal =
+    .desc = Существа без физического тела
+ent-MobObserverBase = наблюдатель
+    .desc = Бу!
+ent-MobObserver = { ent-MobObserverBase }
+    .desc = { ent-MobObserverBase.desc }
+ent-ActionGhostBoo = Бу!
+    .desc = Пугайте экипаж от скуки!
+ent-ActionToggleLighting = Переключить освещение
+    .desc = Переключает отрисовку освещения, чтобы лучше видеть тёмные участки.
+ent-ActionToggleFov = Переключить поле зрения
+    .desc = Переключает поле зрения, чтобы видеть то же, что и игроки.
+ent-ActionToggleGhosts = Переключить призраков
+    .desc = Переключает видимость других призраков.
+ent-ActionToggleGhostHearing = Переключить слух призрака
+    .desc = Переключает между прослушиванием всех сообщений и только радиосообщений и сообщений поблизости.

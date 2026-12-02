@@ -1,0 +1,15 @@
+ent-BaseSubstation = подстанция
+    .desc = Понижает напряжение подаваемого в неё электричества.
+ent-BaseSubstationWall = настенная подстанция
+    .desc = Подстанция, рассчитанная на компактные шаттлы и тесные помещения.
+ent-SubstationBasic = { ent-BaseSubstation }
+    .desc = { ent-BaseSubstation.desc }
+    .suffix = базовая, 2,5 МДж
+ent-SubstationBasicEmpty = { ent-BaseSubstation }
+    .desc = { ent-BaseSubstation.desc }
+    .suffix = пустая
+ent-SubstationWallBasic = { ent-BaseSubstationWall }
+    .desc = { ent-BaseSubstationWall.desc }
+    .suffix = базовая, 2 МДж
+ent-BaseSubstationWallFrame = каркас настенной подстанции
+    .desc = Каркас подстанции для строительства.

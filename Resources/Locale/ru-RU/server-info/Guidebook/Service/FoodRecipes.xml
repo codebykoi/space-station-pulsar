@@ -1,0 +1,52 @@
+<Document>
+
+# Рецепты для микроволновки
+
+Это последняя опубликованная версия сборника рецептов «Kitchen de Cuisine» от Центрального Командования Нанотрейзен — для приготовления поварами на судах Нанотрейзен.
+
+## Пицца
+<GuideMicrowaveGroupEmbed Group="Pizza"/>
+
+## Основные блюда
+<GuideMicrowaveGroupEmbed Group="Savory"/>
+
+## Хлеб
+<GuideMicrowaveGroupEmbed Group="Breads"/>
+
+## Завтраки
+<GuideMicrowaveGroupEmbed Group="Breakfast"/>
+
+## Блюда для ниан
+<GuideMicrowaveGroupEmbed Group="Moth"/>
+
+## Паста и лапша
+<GuideMicrowaveGroupEmbed Group="Pasta"/>
+
+## Выпечка и десерты
+<GuideMicrowaveGroupEmbed Group="Dessert"/>
+
+## Супы и похлёбки
+<GuideMicrowaveGroupEmbed Group="Soup"/>
+
+## Пироги и тарты
+<GuideMicrowaveGroupEmbed Group="Pie"/>
+
+## Батончики и печенье
+<GuideMicrowaveGroupEmbed Group="BarsAndCookies"/>
+
+## Торты
+<GuideMicrowaveGroupEmbed Group="Cake"/>
+
+## Салаты
+<GuideMicrowaveGroupEmbed Group="Salad"/>
+
+## Лечебные блюда
+<GuideMicrowaveGroupEmbed Group="Medicinal"/>
+
+## Прочее
+<GuideMicrowaveGroupEmbed Group="Other"/>
+
+## Секретное
+<GuideMicrowaveGroupEmbed Group="Secret"/>
+
+</Document>

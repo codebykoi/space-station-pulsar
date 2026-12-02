@@ -1,0 +1,40 @@
+verb-system-null-server-response = Сущность вне поля зрения. Вы не должны это видеть.
+
+
+# if verbs have a range of targets (e.g., multiple ejectables) you can
+# usually just use Entity.Name. But it is a bit odd when targeting yourself
+verb-self-target-pronoun = Себя
+
+
+# verb categories & common verbs. These appear across multiple systems, so they may as well go here.
+
+verb-categories-admin = Админ
+verb-categories-debug = Отладка
+verb-categories-examine = Осмотр
+verb-categories-eject = Извлечь
+verb-categories-insert = Вставить
+verb-categories-buckle = Пристегнуть
+verb-categories-unbuckle = Отстегнуть
+verb-categories-rotate = Повернуть
+verb-categories-smite = Кара
+verb-categories-tricks = Трюки
+verb-categories-transfer = Задать сумму перевода
+verb-categories-split = Разделить
+verb-categories-instrument-style = Стиль инструмента
+verb-categories-channel-select = Каналы
+verb-categories-set-sensor = Датчик
+verb-categories-timer = Установить задержку
+verb-categories-lever = Рычаг
+verb-categories-select-type = Выбрать тип
+verb-categories-fax = Установить получателя
+verb-categories-power-level = Уровень мощности
+verb-categories-adjust = Настроить
+verb-categories-select-target = Выбрать цель
+
+verb-common-toggle-light = Переключить свет
+verb-common-close = Закрыть
+verb-common-open = Открыть
+verb-common-close-ui = Закрыть интерфейс
+verb-common-open-ui = Открыть интерфейс
+verb-common-enter = Войти
+verb-common-exit = Выйти

@@ -1,0 +1,9 @@
+ent-AirSensorVoxBase =
+    .suffix = атмосфера воксов
+    .desc = { "" }
+ent-AirSensorVox = { ent-AirSensor }
+    .desc = { ent-AirSensor.desc }
+    .suffix = { ent-AirSensorVoxBase.suffix }
+ent-AirAlarmVox = { ent-AirAlarm }
+    .desc = { ent-AirAlarm.desc }
+    .suffix = атмосфера воксов, авторежим отключён

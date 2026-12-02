@@ -1,0 +1,9 @@
+ent-CableDetStack = детонирующий шнур
+    .desc = Детонирующий шнур для устранения всего, что стоит на вашем пути.
+    .suffix = полный
+ent-CableDetStack10 = { ent-CableDetStack }
+    .desc = { ent-CableDetStack.desc }
+    .suffix = 10
+ent-CableDetStack1 = { ent-CableDetStack }
+    .desc = { ent-CableDetStack.desc }
+    .suffix = 1

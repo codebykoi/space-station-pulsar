@@ -1,0 +1,10 @@
+ent-MopBucket = ведро для швабры
+    .desc = Вмещает воду и слёзы уборщика.
+ent-MopBucketFull = ведро для швабры
+    .desc = { ent-MopBucket.desc }
+    .suffix = полное
+ent-MopBucketCubeWrapped = куб ведра для швабры
+    .desc = Разверните, чтобы получить куб ведра для швабры.
+    .suffix = { ent-BaseWrappedCube.suffix }
+ent-JanitorialTrolley = уборочная тележка
+    .desc = Это альфа и омега санитарии.

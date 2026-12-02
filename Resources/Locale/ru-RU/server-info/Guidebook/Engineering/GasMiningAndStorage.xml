@@ -1,0 +1,66 @@
+<Document>
+  # Добыча и хранение газов
+  Газы на станции часто расходуются безвозвратно. Теряются ли они в [textlink="космосе" link="Spacing"] или сгорают в камере сгорания — станции нужно уметь производить новый газ взамен утраченного.
+  Кроме того, этот газ нужно хранить безопасно и эффективно.
+
+  ## Газовые майнеры
+  Газовые майнеры служат для пополнения запасов газа на станции. Их можно найти в газовых резервуарах в атмосферном отсеке.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
+  </Box>
+
+  Газовые майнеры непрерывно производят газ комнатной температуры и выталкивают его в окружающую атмосферу. Питание им не требуется, и они не останавливаются, пока не достигнут заданного [bold]давления отсечки[/bold].
+
+  Больше информации о газовых майнерах можно получить, осмотрев их с помощью [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Попробуйте осмотреть майнеры, показанные выше.
+
+  Газовые майнеры бывают нескольких уровней: у крупных версий давление отсечки выше, чем у малых.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation" Caption="1000 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 кПа"/>
+  </Box>
+
+  Если газовый майнер отсоединить от станции, его можно заново закрепить обычным гаечным ключом.
+
+  ## Хранение газов
+  Газовые резервуары служат для хранения газа, произведённого майнерами, и для подачи его в другие системы. Они находятся в атмосферном отсеке.
+
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasOutletInjector" Rotation="270" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Пример небольшого газового резервуара[/italic][/color]
+  </Box>
+
+  Различные атмосферные системы добавляют газы в газовые резервуары и забирают их оттуда.
+  Например:
+  - Газовый майнер подаёт свежие газы в газовые резервуары, если там есть место.
+  - Сеть рециркуляции закачивает возвращённые газы обратно в газовые резервуары для повторного использования.
+  - Такие системы, как дистронет и камера сгорания, забирают газы из газовых резервуаров.
+
+  Газовые резервуары рассчитаны на то, что их содержимое можно измерить с помощью [textlink="газового анализатора" link="AtmosTools"].
+  Поскольку выпускной вент — это [textlink="пассивный вент" link="PassiveVent"], с помощью [textlink="газового анализатора" link="AtmosTools"] можно измерить содержание газа на входе [textlink="насоса" link="Pumps"], который качает из газового резервуара.
+</Document>

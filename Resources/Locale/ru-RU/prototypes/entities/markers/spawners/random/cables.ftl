@@ -1,0 +1,9 @@
+ent-RandomCableHVSpawner = спавнер силовых кабелей ВН
+    .suffix = 50%
+    .desc = { "" }
+ent-RandomCableMVSpawner = спавнер силовых кабелей СН
+    .suffix = 50%
+    .desc = { "" }
+ent-RandomCableApcExtensionSpawner = спавнер силовых кабелей НН
+    .suffix = 50%
+    .desc = { "" }

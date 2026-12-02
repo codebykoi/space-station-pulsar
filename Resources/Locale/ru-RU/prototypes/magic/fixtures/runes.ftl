@@ -1,0 +1,11 @@
+ent-BaseRune = руна
+ent-CollideRune = руна столкновения
+ent-ActivateRune = руна активации
+ent-CollideTimerRune = руна столкновения с таймером
+ent-ExplosionRune = руна взрыва
+ent-StunRune = руна оглушения
+ent-IgniteRune = руна поджога
+ent-ExplosionTimedRune = руна взрыва с таймером
+ent-ExplosionActivateRune = руна взрыва по активации
+ent-FlashRune = руна вспышки
+ent-FlashRuneTimer = руна вспышки с таймером

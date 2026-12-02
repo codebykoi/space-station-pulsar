@@ -1,0 +1,15 @@
+ent-ShuttleGunSvalinnMachineGunCircuitboard = машинная плата пулемёта «Свалинн» LSE-400c
+    .desc = Машинная печатная плата для пулемёта «Свалинн» LSE-400c.
+    .suffix = НЕ МАППИТЬ, машинная плата
+ent-ShuttleGunPerforatorCircuitboard = машинная плата орудия «Перфоратор» LSE-1200c
+    .desc = Машинная печатная плата для орудия «Перфоратор» LSE-1200c.
+    .suffix = НЕ МАППИТЬ, машинная плата
+ent-ShuttleGunFriendshipCircuitboard = машинная плата орудия «Дружба» EXP-320g
+    .desc = Машинная печатная плата для орудия «Дружба» EXP-320g.
+    .suffix = НЕ МАППИТЬ, машинная плата
+ent-ShuttleGunDusterCircuitboard = машинная плата орудия «Дастер» EXP-2100g
+    .desc = Машинная печатная плата для орудия «Дастер» EXP-2100g.
+    .suffix = НЕ МАППИТЬ, машинная плата
+ent-ShuttleGunKineticCircuitboard = машинная плата дематериализатора материи PTK-800
+    .desc = Машинная печатная плата для дематериализатора материи PTK-800.
+    .suffix = НЕ МАППИТЬ, машинная плата

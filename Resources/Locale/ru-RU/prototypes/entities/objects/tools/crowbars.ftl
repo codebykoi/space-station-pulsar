@@ -1,0 +1,12 @@
+ent-BaseCrowbar = лом
+    .desc = Многофункциональный инструмент для самых разных задач: от взлома дверей до избиения межпространственных захватчиков.
+ent-Crowbar = { ent-BaseCrowbar }
+    .desc = { ent-BaseCrowbar.desc }
+ent-CrowbarRed = { ent-BaseCrowbar }
+    .desc = { ent-BaseCrowbar.desc }
+ent-CrowbarGreen = { ent-BaseCrowbar }
+    .desc = { ent-BaseCrowbar.desc }
+ent-CrowbarOrange = { ent-BaseCrowbar }
+    .desc = { ent-BaseCrowbar.desc }
+ent-CrowbarYellow = { ent-BaseCrowbar }
+    .desc = { ent-BaseCrowbar.desc }

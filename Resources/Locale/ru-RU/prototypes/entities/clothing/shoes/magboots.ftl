@@ -1,0 +1,16 @@
+ent-ClothingShoesBootsMagBase = магнитные ботинки
+    .desc = Магнитные ботинки, часто используемые при выходе в открытый космос, чтобы владелец надёжно держался за корпус аппарата.
+ent-ClothingShoesBootsMag = { ent-ClothingShoesBootsMagBase }
+    .desc = { ent-ClothingShoesBootsMagBase.desc }
+ent-ClothingShoesBootsMagAdv = продвинутые магнитные ботинки
+    .desc = Магнитные ботинки по последнему слову техники, которые не замедляют своего владельца.
+ent-ClothingShoesBootsMagSci = { ent-ClothingShoesBootsMagBase }
+    .desc = { ent-ClothingShoesBootsMagBase.desc }
+ent-ClothingShoesBootsMagBlinding = магнитные ботинки ослепляющей скорости
+    .desc = На таком сногсшибательном ловкаче, как ты, они будут смотреться сногсшибательно.
+ent-ClothingShoesBootsMagSyndie = кроваво-красные магнитные ботинки
+    .desc = Созданы путём обратной разработки магнитных ботинок ОБР: мощное магнитное притяжение и встроенные двигатели. Вмещают 0,75 л газа.
+ent-ClothingShoesBootsMagERT = магнитные ботинки ОБР
+    .desc = Улучшенные магнитные ботинки, используемые отрядами быстрого реагирования Нанотрейзен: мощное магнитное притяжение и встроенные двигатели. Вмещают 0,75 л газа.
+ent-ActionToggleMagboots = Переключить магнитные ботинки
+    .desc = Включает и выключает магнитные ботинки.

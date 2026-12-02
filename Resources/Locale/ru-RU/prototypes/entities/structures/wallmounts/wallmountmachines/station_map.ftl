@@ -1,0 +1,12 @@
+ent-BaseStationMap =
+    .suffix = настенная
+    .desc = { "" }
+ent-StationMapBroken = карта станции
+    .desc = Бывшая карта окружающей станции.
+    .suffix = настенная, сломанная
+ent-StationMap = карта станции
+    .desc = Виртуальная карта окружающей станции.
+    .suffix = { ent-BaseStationMap.suffix }
+ent-StationMapAssembly = каркас карты станции
+    .desc = Каркас карты станции.
+    .suffix = { ent-BaseStationMap.suffix }

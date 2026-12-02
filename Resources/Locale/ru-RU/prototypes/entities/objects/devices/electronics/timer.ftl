@@ -1,0 +1,9 @@
+ent-SignalTimerElectronics = плата сигнального таймера
+    .desc = Электронная плата, используемая в схеме таймера. Похоже, отвёрткой можно сменить тип платы.
+    .suffix = { ent-BaseElectronics.suffix }
+ent-ScreenTimerElectronics = плата экранного таймера
+    .desc = { ent-SignalTimerElectronics.desc }
+    .suffix = { ent-BaseElectronics.suffix }
+ent-BrigTimerElectronics = плата таймера брига
+    .desc = { ent-SignalTimerElectronics.desc }
+    .suffix = { ent-BaseElectronics.suffix }

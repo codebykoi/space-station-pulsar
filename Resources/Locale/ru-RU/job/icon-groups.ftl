@@ -1,0 +1,16 @@
+job-icon-group-command = Командование
+job-icon-group-cargo = Снабжение
+job-icon-group-engineering = Инженерия
+job-icon-group-medical = Медицина
+job-icon-group-science = Наука
+job-icon-group-security = Служба безопасности
+job-icon-group-service = Сервис
+job-icon-group-theatre = Театр
+job-icon-group-civilian = Гражданские
+job-icon-group-silicon = Силиконы
+job-icon-group-centcomm = ЦентКом
+job-icon-group-task-force = Оперативная группа
+job-icon-group-antagonist = Антагонист
+job-icon-group-misc = Разное
+job-icon-group-blank = Пусто
+job-icon-group-admin = Админ

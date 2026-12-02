@@ -1,0 +1,44 @@
+{
+  "source_lang": "en-US",
+  "target_lang": "ru-RU",
+  "provider": "openrouter",
+  "providers": {
+    "openrouter": {
+      "type": "openai_compat",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "api_key": "",
+      "model": "anthropic/claude-sonnet-4",
+      "site_url": "https://github.com/space-station-pulsar",
+      "app_name": "Space Station Pulsar Translator"
+    },
+    "local": {
+      "type": "openai_compat",
+      "base_url": "http://localhost:1234/v1",
+      "api_key_env": "LOCAL_LLM_API_KEY",
+      "api_key": "local",
+      "model": "local-model"
+    },
+    "ollama": {
+      "type": "ollama",
+      "base_url": "http://localhost:11434",
+      "model": "qwen2.5:14b",
+      "num_ctx": 8192
+    }
+  },
+  "translation": {
+    "batch_size": 15,
+    "max_chars_per_batch": 6000,
+    "temperature": 0.35,
+    "two_pass": false,
+    "max_retries": 3,
+    "timeout_seconds": 180,
+    "auto_repair_fluent": true
+  },
+  "paths": {
+    "repo_root": "",
+    "locale_dir": "Resources/Locale",
+    "prototypes_dir": "Resources/Prototypes",
+    "state_dir": ".state"
+  }
+}

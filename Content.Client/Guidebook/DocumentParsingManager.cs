@@ -23,6 +23,12 @@ public sealed partial class DocumentParsingManager
     [Dependency] private IResourceManager _resourceManager = default!;
     [Dependency] private ISandboxHelper _sandboxHelper = default!;
 
+    ///_PulsarStart
+    [Dependency] private ILocalizationManager _loc = default!;
+
+    private static readonly ResPath ServerInfoRoot = new("/ServerInfo");
+    //_PulsarEnd
+
     private readonly Dictionary<string, Parser<char, Control>> _tagControlParsers = new();
     private Parser<char, Control> _controlParser = default!;
 
@@ -51,18 +57,38 @@ public sealed partial class DocumentParsingManager
         _sawmill = Logger.GetSawmill("Guidebook");
     }
 
+    ///<summary>
+    /// _Pulsar
+    ///</summary>
+    public ResPath ResolveLocalizedPath(ResPath path)
+    {
+        var culture = _loc.DefaultCulture?.Name;
+        if (!string.IsNullOrEmpty(culture) && path.TryRelativeTo(ServerInfoRoot, out var rel))
+        {
+            var localized = new ResPath($"/Locale/{culture}/server-info") / rel.Value;
+            if (_resourceManager.ContentFileExists(localized))
+                return localized;
+        }
+
+        return path;
+    }
+
     public bool TryAddMarkup(Control control, ProtoId<GuideEntryPrototype> entryId)
     {
         if (!_prototype.Resolve(entryId, out var entry))
             return false;
 
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        //_PulsarPatch
+        using var file = _resourceManager.ContentFileReadText(ResolveLocalizedPath(entry.Text));
+
         return TryAddMarkup(control, file.ReadToEnd());
     }
 
     public bool TryAddMarkup(Control control, GuideEntry entry)
     {
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        //_PulsarPatch
+        using var file = _resourceManager.ContentFileReadText(ResolveLocalizedPath(entry.Text));
+
         return TryAddMarkup(control, file.ReadToEnd());
     }
 

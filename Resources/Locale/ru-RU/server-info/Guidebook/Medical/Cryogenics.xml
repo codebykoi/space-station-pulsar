@@ -1,0 +1,54 @@
+<Document>
+# Криогеника
+Разобраться в криогенике может быть немного сложно, но, надеюсь, быстро пробежавшись по этой схеме, вы поймёте, как с ней работать! Итак, давайте разберём, что делает каждая часть:
+
+- Вход воздуха: Воздух поступает сюда через распределительную сеть или баллон, давая находящимся внутри что дышать, а морозильнику — что охлаждать.
+- Газовый насос: Ограничивает давление в сети, чтобы находящихся в трубе не раздавило.
+- Морозильник: Охлаждает воздух, а вместе с ним и пациентов в трубе, чтобы активировался криоксадон.
+- Газовые фильтры: Удаляют отработанный газ (углекислый газ и оксид азота) из контура.
+- Выход воздуха: Сюда уходят отработанные газы — в резервуар или в сеть отходов.
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="0"/>
+<GuideEntityEmbed Entity="CryoPod" Caption="криокапсула" Rotation="0"/>
+<GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Rotation="0"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="180"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="270"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPort" Caption="выход воздуха" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+<GuideEntityEmbed Entity="GasPort" Caption="вход воздуха" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPressurePump" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+</Box>
+
+Не каждая сеть будет выглядеть именно так, но, надеюсь, этого достаточно, чтобы понять основную суть её работы.
+
+Важно отметить: зимняя одежда (и скафандры) делает криогенное лечение менее эффективным или полностью бесполезным. Обязательно снимайте защищающую от холода одежду, прежде чем помещать людей в капсулу.
+
+## Использование капсулы
+После того как всё настроено, вам понадобится особое лекарство — криоксадон. Криоксадон лечит все типы повреждений, пока пациент охлаждён, и его можно либо ввести заранее (таблеткой), либо залить прямо в ячейку с помощью мензурки. Учтите: пациенты не начнут лечиться, пока не охладятся до нужной температуры, поэтому, возможно, стоит немного подождать, прежде чем ставить мензурку внутрь.
+
+## Дополнительная информация:
+
+Стандартное давление для газового насоса — 100,325 кПа. Криоксадон действует при температуре ниже 170 К, но обычно холодильник выставляют на 100 К, чтобы заморозка шла быстрее.
+
+<GuideReagentEmbed Reagent="Aloxadone"/>
+<GuideReagentEmbed Reagent="Arcryox"/>
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Doxarubixadone"/>
+<GuideReagentEmbed Reagent="Dexalin"/>
+<GuideReagentEmbed Reagent="Leporazine"/>
+<GuideReagentEmbed Reagent="Opporozidone"/>
+
+</Document>

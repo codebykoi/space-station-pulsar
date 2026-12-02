@@ -1,0 +1,100 @@
+station-beacon-general = Общий
+
+station-beacon-command = Командование
+station-beacon-bridge = Мост
+station-beacon-vault = Хранилище
+station-beacon-gateway = Врата
+station-beacon-captain = Капитан
+station-beacon-hop = ГП
+
+station-beacon-security = СБ
+station-beacon-brig = Бриг
+station-beacon-brig-med = Медпункт брига
+station-beacon-warden = Смотритель
+station-beacon-hos = ГСБ
+station-beacon-armory = Арсенал
+station-beacon-perma-brig = Пожизненное
+station-beacon-detective = Детектив
+station-beacon-courtroom = Зал суда
+station-beacon-law = Кабинет юриста
+station-beacon-security-checkpoint = КПП
+
+station-beacon-medical = Медицинский отсек
+station-beacon-medbay = Медотсек
+station-beacon-chemistry = Химия
+station-beacon-cryonics = Криокапсулы
+station-beacon-cmo = ГВ
+station-beacon-morgue = Морг
+station-beacon-surgery = Хирургия
+station-beacon-psychology = Психология
+station-beacon-clinic = Медпункт
+
+station-beacon-science = Наука
+station-beacon-research-and-development = Исследования
+station-beacon-research-server = Сервер
+station-beacon-research-director = НР
+station-beacon-robotics = Робототехника
+station-beacon-artifact-lab = Артефакт
+station-beacon-anomaly-gen = Аномалия
+
+station-beacon-supply = Снабжение
+station-beacon-cargo = Карго
+station-beacon-cargo-bay = Грузовой отсек
+station-beacon-qm = КМ
+station-beacon-salvage = Утилизация
+
+station-beacon-engineering = Инженерный отдел
+station-beacon-ce = СИ
+station-beacon-ame = АМЕ
+station-beacon-solars = Солнечные панели
+station-beacon-solars-N = Солнечные панели С
+station-beacon-solars-NE = Солнечные панели СВ
+station-beacon-solars-E = Солнечные панели В
+station-beacon-solars-SE = Солнечные панели ЮВ
+station-beacon-solars-S = Солнечные панели Ю
+station-beacon-solars-SW = Солнечные панели ЮЗ
+station-beacon-solars-W = Солнечные панели З
+station-beacon-solars-NW = Солнечные панели СЗ
+station-beacon-gravgen = Гравитация
+station-beacon-pa = Управление УЧ
+station-beacon-smes = СМЕС
+station-beacon-telecoms = Телекоммуникации
+station-beacon-atmos = Атмос
+station-beacon-teg = ТЭГ
+station-beacon-tech-vault = Теххранилище
+station-beacon-anchor = Якорь
+
+station-beacon-service = Сервис
+station-beacon-kitchen = Кухня
+station-beacon-bar = Бар
+station-beacon-botany = Ботаника
+station-beacon-janitor = Уборщик
+
+station-beacon-ai = ИИ
+station-beacon-ai-sat = Спутник ИИ
+station-beacon-ai-core = Ядро ИИ
+station-beacon-ai-upload = Загрузка ИИ
+station-beacon-ai-power = Питание ИИ
+
+station-beacon-arrivals = Прибытие
+station-beacon-evac = Эвакуация
+station-beacon-docking-arm = Стыковочный узел
+station-beacon-eva-storage = Хранилище ВКД
+station-beacon-chapel = Церковь
+station-beacon-library = Библиотека
+station-beacon-reporter = Репортёр
+station-beacon-dorms = Общежитие
+station-beacon-theater = Театр
+station-beacon-tools = Инструменты
+station-beacon-disposals = Мусоросброс
+station-beacon-cryosleep = Криосон
+station-beacon-escape-pod = Спасательная капсула
+station-beacon-escape-pod-N = Спасательная капсула С
+station-beacon-escape-pod-NE = Спасательная капсула СВ
+station-beacon-escape-pod-E = Спасательная капсула В
+station-beacon-escape-pod-SE = Спасательная капсула ЮВ
+station-beacon-escape-pod-S = Спасательная капсула Ю
+station-beacon-escape-pod-SW = Спасательная капсула ЮЗ
+station-beacon-escape-pod-W = Спасательная капсула З
+station-beacon-escape-pod-NW = Спасательная капсула СЗ
+station-beacon-vox = Комната отдыха воксов

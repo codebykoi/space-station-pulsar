@@ -1,0 +1,15 @@
+ent-SinkEmpty = раковина
+    .desc = Краны затянуты с максимально возможным усилием, но, говорят, всё равно подтекают.
+    .suffix = пустая
+ent-Sink = { ent-SinkEmpty }
+    .desc = { ent-SinkEmpty.desc }
+    .suffix = с водой
+ent-SinkWide = широкая раковина
+    .desc = { ent-SinkEmpty.desc }
+    .suffix = { ent-Sink.suffix }
+ent-SinkStemless = раковина
+    .desc = { ent-SinkEmpty.desc }
+    .suffix = { ent-SinkEmpty.suffix }
+ent-SinkStemlessWater = раковина
+    .desc = { ent-SinkEmpty.desc }
+    .suffix = с водой

@@ -1,0 +1,15 @@
+ent-MobMouse = мышь
+    .desc = Писк!
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobMouseDead = мышь
+    .desc = Писк!
+    .suffix = мёртвая
+ent-MobMouse1 = { ent-MobMouse }
+    .desc = { ent-MobMouse.desc }
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobMouse2 = { ent-MobMouse }
+    .desc = { ent-MobMouse.desc }
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobMouseCancer = раковая мышь
+    .desc = Токсичная. Писк!
+    .suffix = { ent-SimpleMobBase.suffix }

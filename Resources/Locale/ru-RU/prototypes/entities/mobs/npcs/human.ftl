@@ -1,0 +1,12 @@
+ent-MobCivilian = гражданский
+    .desc = Жалкая кучка секретов.
+ent-MobSalvager = утилизатор
+ent-MobSpirate = космопират
+    .desc = Йарр!
+ent-MobSyndicateFootsoldier = пехотинец Синдиката
+ent-MobSyndicateFootsoldierPilot = пилот шаттла Синдиката
+ent-SalvageHumanCorpse = неопознанный труп
+    .desc = Кажется, он мёртв.
+    .suffix = мёртвый
+ent-MobCluwne = человек
+    .desc = Несчастный, подвергшийся полиморфу.

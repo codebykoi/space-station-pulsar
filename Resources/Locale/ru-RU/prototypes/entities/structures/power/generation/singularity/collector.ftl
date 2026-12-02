@@ -1,0 +1,9 @@
+ent-RadiationCollector = коллектор излучения
+    .desc = Машина, собирающая излучение и превращающая его в энергию. Для работы требуется газообразная плазма.
+    .suffix = пустой баллон
+ent-RadiationCollectorNoTank = { ent-RadiationCollector }
+    .desc = { ent-RadiationCollector.desc }
+    .suffix = без баллона
+ent-RadiationCollectorFullTank = { ent-RadiationCollector }
+    .desc = { ent-RadiationCollector.desc }
+    .suffix = заполненный баллон

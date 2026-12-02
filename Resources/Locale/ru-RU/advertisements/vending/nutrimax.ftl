@@ -1,0 +1,9 @@
+advertisement-nutrimax-1 = Мы любим растения!
+advertisement-nutrimax-2 = А вам не хочется?
+advertisement-nutrimax-3 = Лучшие садоводы во вселенной!
+advertisement-nutrimax-4 = Нам нравятся большие растения.
+advertisement-nutrimax-5 = Мягкий грунт...
+advertisement-nutrimax-6 = Вёдра теперь в комплекте!
+advertisement-nutrimax-7 = Чем больше растение, тем лучше!
+thankyou-nutrimax-1 = Пора сажать!
+thankyou-nutrimax-2 = Покопайтесь в земле!

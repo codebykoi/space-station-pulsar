@@ -1,0 +1,14 @@
+### EscapeMenu.xaml
+
+ui-escape-title = Меню игры
+ui-escape-options = Настройки
+ui-escape-rules = Правила
+ui-escape-guidebook = Руководство
+ui-escape-wiki = Вики
+ui-escape-disconnect = Отключиться
+ui-escape-quit = Выйти
+ui-escape-feedback = Обратная связь
+ui-escape-bug-report = Сообщить об ошибке
+ui-escape-remarks = Замечания администрации
+
+ui-escape-remarks-button-disabled = Эта функция отключена на сервере.

@@ -1,0 +1,22 @@
+badfeeling-artifact-1 = Что-то здесь не так.
+badfeeling-artifact-2 = В животе появляется странное ощущение.
+badfeeling-artifact-3 = Инстинкты пытаются вас о чём-то предупредить.
+badfeeling-artifact-4 = Кто-то только что прошёл по вашей могиле.
+badfeeling-artifact-5 = В воздухе витает странное ощущение.
+badfeeling-artifact-6 = В воздухе витает странный запах.
+badfeeling-artifact-7 = Кончики пальцев покалывает.
+badfeeling-artifact-8 = Вы чувствуете в себе что-то колдовское.
+badfeeling-artifact-9 = Вас охватывает страшное предчувствие.
+badfeeling-artifact-10 = У вас нехорошее предчувствие.
+badfeeling-artifact-11 = Кожа на голове покалывает.
+badfeeling-artifact-12 = Свет, кажется, мерцает.
+badfeeling-artifact-13 = Тени, кажется, удлиняются.
+badfeeling-artifact-14 = Стены сжимаются.
+badfeeling-artifact-15 = Что-то не так.
+
+badfeeling-artifact-drastic-1 = Кто-то пытается тебя убить!
+badfeeling-artifact-drastic-2 = Там, снаружи, что-то есть!
+badfeeling-artifact-drastic-3 = Что с тобой происходит?
+badfeeling-artifact-drastic-4 = О БОЖЕ!
+badfeeling-artifact-drastic-5 = ПОМОГИТЕ МНЕ!
+badfeeling-artifact-drastic-6 = Тебе нужно убираться отсюда!

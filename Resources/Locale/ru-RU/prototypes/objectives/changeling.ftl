@@ -1,0 +1,12 @@
+ent-ChangelingSurviveObjective = Выжить.
+    .desc = Мы должны выжить любой ценой.
+ent-ChangelingEscapeIdentityObjective =
+    .desc = Мы должны сбежать, приняв личность цели, и носить ID-карту с именем цели.
+ent-ChangelingEscapeDepartmentObjective =
+    .desc = Мы должны сбежать, приняв личность и ID-карту любого сотрудника этого отдела.
+ent-ChangelingKillRandomPersonObjective =
+    .desc = Этот человек — наша добыча. Мы должны проследить, чтобы он остался мёртвым на станции.
+ent-ChangelingMostDevouredObjective = Поглотить больше всех гуманоидов.
+    .desc = Мы должны поглотить больше уникальных гуманоидов, чем все остальные генокрады.
+ent-ChangelingMostExtractedObjective = Извлечь больше всех личностей.
+    .desc = Мы должны извлечь больше уникальных последовательностей ДНК, чем все остальные генокрады, — поглощая или иным способом.

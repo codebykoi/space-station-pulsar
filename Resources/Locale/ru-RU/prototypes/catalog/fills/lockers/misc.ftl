@@ -1,0 +1,12 @@
+ent-LockerSyndicatePersonalFilled = { ent-LockerSyndicatePersonal }
+    .desc = Это личный шкафчик для снаряжения оперативника.
+    .suffix = нюкер, заполненный
+ent-LockerSyndicateWallFilled = { ent-LockerWallSyndicate }
+    .desc = Это личный шкафчик для снаряжения оперативника.
+    .suffix = нюкер, заполненный
+ent-ClosetMaintenanceFilledRandom = { ent-ClosetMaintenance }
+    .desc = { ent-ClosetMaintenance.desc }
+    .suffix = заполненный, случайный
+ent-ClosetWallMaintenanceFilledRandom = { ent-ClosetWall }
+    .desc = { ent-ClosetWall.desc }
+    .suffix = заполненный, случайный

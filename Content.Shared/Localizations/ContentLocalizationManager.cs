@@ -10,7 +10,9 @@ namespace Content.Shared.Localizations
         [Dependency] private ILocalizationManager _loc = default!;
 
         // If you want to change your codebase's language, do it here.
-        private const string Culture = "en-US";
+
+        // _Pulsar
+        private const string Culture = "ru-RU";
 
         /// <summary>
         /// Custom format strings used for parsing and displaying minutes:seconds timespans.
@@ -26,8 +28,23 @@ namespace Content.Shared.Localizations
         public void Initialize()
         {
             var culture = new CultureInfo(Culture);
-
             _loc.LoadCulture(culture);
+            RegisterCommonFunctions(culture);
+
+            var cultureEn = new CultureInfo("en-US");
+            if (!culture.Equals(cultureEn))
+            {
+                _loc.LoadCulture(cultureEn);
+                RegisterCommonFunctions(cultureEn);
+                _loc.SetFallbackCulture(cultureEn);
+            }
+
+            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
+            _loc.AddFunction(cultureEn, "MANY", FormatMany);
+        }
+
+        private void RegisterCommonFunctions(CultureInfo culture)
+        {
             _loc.AddFunction(culture, "PRESSURE", FormatPressure);
             _loc.AddFunction(culture, "POWERWATTS", FormatPowerWatts);
             _loc.AddFunction(culture, "POWERJOULES", FormatPowerJoules);
@@ -39,18 +56,8 @@ namespace Content.Shared.Localizations
             _loc.AddFunction(culture, "NATURALFIXED", FormatNaturalFixed);
             _loc.AddFunction(culture, "NATURALPERCENT", FormatNaturalPercent);
             _loc.AddFunction(culture, "PLAYTIME", FormatPlaytime);
-
-
-            /*
-             * The following language functions are specific to the english localization. When working on your own
-             * localization you should NOT modify these, instead add new functions specific to your language/culture.
-             * This ensures the english translations continue to work as expected when fallbacks are needed.
-             */
-            var cultureEn = new CultureInfo("en-US");
-
-            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
-            _loc.AddFunction(cultureEn, "MANY", FormatMany);
         }
+
 
         private ILocValue FormatMany(LocArgs args)
         {
@@ -88,7 +95,7 @@ namespace Content.Shared.Localizations
 
         private ILocValue FormatMakePlural(LocArgs args)
         {
-            var text = ((LocValueString) args.Args[0]).Value;
+            var text = ((LocValueString)args.Args[0]).Value;
             var split = text.Split(" ", 1);
             var firstWord = split[0];
             if (PluralEsRule.IsMatch(firstWord))
@@ -110,29 +117,35 @@ namespace Content.Shared.Localizations
         // TODO: allow fluent to take in lists of strings so this can be a format function like it should be.
         /// <summary>
         /// Formats a list as per english grammar rules.
+        /// _Pulsar:
+        /// Edited to support ru-RU localization
         /// </summary>
         public static string FormatList(List<string> list)
         {
+            var and = Loc.GetString("generic-and");
             return list.Count switch
             {
                 <= 0 => string.Empty,
                 1 => list[0],
-                2 => $"{list[0]} and {list[1]}",
-                _ => $"{string.Join(", ", list.GetRange(0, list.Count - 1))}, and {list[^1]}"
+                2 => $"{list[0]} {and} {list[1]}",
+                _ => $"{string.Join(", ", list.GetRange(0, list.Count - 1))} {and} {list[^1]}"
             };
         }
 
         /// <summary>
         /// Formats a list as per english grammar rules, but uses or instead of and.
+        /// _Pulsar:
+        /// Edited to support ru-RU localization
         /// </summary>
         public static string FormatListToOr(List<string> list)
         {
+            var or = Loc.GetString("generic-or");
             return list.Count switch
             {
                 <= 0 => string.Empty,
                 1 => list[0],
-                2 => $"{list[0]} or {list[1]}",
-                _ => $"{string.Join(", ", list.GetRange(0, list.Count - 1))}, or {list[^1]}"
+                2 => $"{list[0]} {or} {list[1]}",
+                _ => $"{string.Join(", ", list.GetRange(0, list.Count - 1))} {or} {list[^1]}"
             };
         }
 

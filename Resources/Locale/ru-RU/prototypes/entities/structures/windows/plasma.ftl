@@ -1,0 +1,10 @@
+ent-PlasmaWindow = плазменное окно
+    .desc = { ent-BaseWindowStructure.desc }
+ent-PlasmaWindowDirectional = направленное плазменное окно
+    .desc = Не заляпайте стекло внизу.
+ent-PlasmaWindowDirectionalCorner = { ent-PlasmaWindowDirectional }
+    .desc = { ent-PlasmaWindowDirectional.desc }
+    .suffix = угловое
+ent-PlasmaWindowDiagonal = { ent-PlasmaWindow }
+    .desc = { ent-BaseWindowStructure.desc }
+    .suffix = диагональное

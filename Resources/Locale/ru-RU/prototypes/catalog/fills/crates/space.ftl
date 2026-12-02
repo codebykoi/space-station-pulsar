@@ -1,0 +1,14 @@
+ent-CrateEvaKit = набор EVA
+    .desc = Набор из двух престижных скафандров EVA и шлемов к ним. Для вскрытия требуется доступ Командования или Внешний доступ.
+    .suffix = { ent-CrateBaseSecure.suffix }
+ent-CrateSpaceJetpack = ящик с джетпаками
+    .desc = Два джетпака для тех, кто не умеет пользоваться огнетушителем.
+ent-CrateSpaceMiniJetpack = ящик с мини-джетпаками
+    .desc = Два мини-джетпака для тех, кто хочет испытаний посерьёзнее.
+ent-CrateSpaceGyroscope = ящик с гироскопом
+    .desc = Содержит упакованный гироскоп.
+ent-CrateSpaceThruster = ящик с двигателем
+    .desc = Содержит упакованный двигатель.
+ent-CrateSpaceShuttlePower = ящик для энергоснабжения шаттла
+    .desc = Ящик со всем необходимым для энергоснабжения шаттла.
+    .suffix = { ent-CrateBaseSecure.suffix }

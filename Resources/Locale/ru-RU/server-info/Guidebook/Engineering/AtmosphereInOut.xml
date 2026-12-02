@@ -1,0 +1,25 @@
+<Document>
+  #Ввод и вывод атмосферы
+  Подача и откачка газов в имеющуюся (или отсутствующую) атмосферу — неотъемлемая часть работы атмосферного техника.
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasPassiveVent"/>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="PortableScrubber"/>
+  </Box>
+
+  С помощью этих устройств атмосферный техник может подавать, откачивать или фильтровать нежелательные газы в любой атмосфере по своему выбору.
+  Это позволяет поддерживать безопасную, пригодную для дыхания атмосферу.
+
+  Некоторые из этих устройств требуют [textlink="питания" link="Power"] для работы и могут быть подключены к [textlink="воздушной сигнализации." link="AirAlarms"]
+
+  [textlink="Подключение" link="Networking"] совместимых устройств к воздушной сигнализации открывает больше возможностей настройки и функций. В противном случае устройства работают по умолчанию, как описано в подразделах.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+
+</Document>

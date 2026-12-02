@@ -1,0 +1,9 @@
+ent-AccessBreakerUnlimited = деструктор аутентификации
+    .desc = Взломанный конфигуратор доступа, специализирующийся на снятии и стирании прав доступа с цифровых замков.
+    .suffix = безлимитный
+ent-AccessBreaker = { ent-AccessBreakerUnlimited }
+    .desc = { ent-AccessBreakerUnlimited.desc }
+    .suffix = ограниченный
+ent-XenoborgAccessBreaker = ксеноборгский деструктор аутентификации
+    .desc = Устройство для стирания прав доступа, разработанное ксеноборгами для взлома цифровых замков.
+    .suffix = ограниченный

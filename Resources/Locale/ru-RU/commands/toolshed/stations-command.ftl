@@ -1,0 +1,10 @@
+command-description-stations-list = Возвращает список всех станций.
+command-description-stations-get = Возвращает активную станцию, но только если она единственная.
+command-description-stations-getowningstation = Возвращает станцию, которой «принадлежит» указанная сущность (в пределах которой она находится).
+command-description-stations-grids = Возвращает все сетки, связанные с указанной станцией.
+command-description-stations-config = Возвращает конфигурацию, связанную с указанной станцией, если она есть.
+command-description-stations-addgrid = Добавляет сетку к указанной станции.
+command-description-stations-rmgrid = Удаляет сетку из указанной станции.
+command-description-stations-rename = Переименовывает указанную станцию.
+command-description-stations-largestgrid = Возвращает наибольшую сетку указанной станции, если она есть.
+command-description-stations-rerollBounties = Сбрасывает все текущие задания станции и выдаёт новый набор.

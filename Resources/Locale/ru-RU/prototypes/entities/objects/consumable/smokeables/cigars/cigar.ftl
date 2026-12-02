@@ -1,0 +1,10 @@
+ent-Cigar = сигара
+    .desc = Коричневый сверток табака и... в общем, вы не совсем уверены, что ещё.
+ent-CigarSpent = { ent-Cigar }
+    .desc = { ent-Cigar.desc }
+    .suffix = докуренная
+ent-CigarGold = элитная гаванская сигара
+    .desc = Сигара, достойная лишь лучших из лучших.
+ent-CigarGoldSpent = { ent-CigarGold }
+    .desc = { ent-CigarGold.desc }
+    .suffix = докуренная

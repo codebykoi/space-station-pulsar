@@ -1,0 +1,8 @@
+smart-fridge-component-try-eject-unknown-entry = Неверный выбор!
+smart-fridge-component-try-eject-out-of-stock = Нет в наличии!
+smart-fridge-component-try-eject-access-denied = Доступ запрещён!
+smart-fridge-component-search-filter = Поиск...
+smart-fridge-component-title = Умный холодильник
+smart-fridge-list-item = {$item} [{$amount}]
+smart-fridge-request-generic = Возврату и обмену не подлежит
+smart-fridge-request-chemistry = Запросить пополнение из химии

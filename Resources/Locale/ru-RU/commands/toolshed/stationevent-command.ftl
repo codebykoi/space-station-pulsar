@@ -1,0 +1,4 @@
+command-description-stationevent-simulate = По прототипу BasicStationEventScheduler, числу раундов N, числу игроков N, среднему времени окончания раунда и его стандартному отклонению симулирует N раундов с событиями, после чего выводит частоту выпадения каждого события.
+command-description-stationevent-lsprob = По прототипу BasicStationEventScheduler выводит вероятности выпадения различных станционных событий из общего пула при текущих условиях.
+command-description-stationevent-lsprobtheoretical = По прототипу BasicStationEventScheduler, числу игроков и времени раунда выводит вероятности выпадения различных станционных событий исходя из указанного числа игроков и времени раунда.
+command-description-stationevent-prob = По прототипу BasicStationEventScheduler и прототипу события возвращает вероятность выпадения одного станционного события из общего пула при текущих условиях.

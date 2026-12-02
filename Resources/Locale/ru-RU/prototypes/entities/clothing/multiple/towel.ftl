@@ -1,0 +1,10 @@
+ent-BaseTowel = базовое полотенце
+    .desc = Если хочешь выжить в этих краях, надо всегда знать, где лежит твоё полотенце.
+ent-TowelColorWhite = белое полотенце
+    .desc = { ent-BaseTowel.desc }
+ent-TowelColorNT = полотенце марки Нанотрейзен
+    .desc = { ent-BaseTowel.desc }
+ent-TowelColorCentcom = полотенце Центком
+    .desc = { ent-BaseTowel.desc }
+ent-TowelColorSyndicate = полотенце Синдиката
+    .desc = { ent-BaseTowel.desc }

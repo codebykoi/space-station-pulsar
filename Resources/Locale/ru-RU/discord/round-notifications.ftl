@@ -1,0 +1,5 @@
+discord-round-notifications-new = Начинается новый раунд!
+discord-round-notifications-started = Раунд #{$id} на карте «{$map}» начался.
+discord-round-notifications-end = Раунд #{$id} завершён. Продолжительность: {$hours} ч, {$minutes} мин, {$seconds} сек.
+discord-round-notifications-end-ping = <@&{$roleId}>, скоро начнётся новый раунд!
+discord-round-notifications-unknown-map = Неизвестно

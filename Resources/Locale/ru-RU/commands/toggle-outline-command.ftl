@@ -1,0 +1,3 @@
+cmd-toggleoutline-desc = Переключает отрисовку контуров у сущностей.
+cmd-toggleoutline-help = Использование: {$command}
+cmd-toggleoutline-notify = Отрисовка контуров: {$cvar}

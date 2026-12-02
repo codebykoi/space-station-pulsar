@@ -1,0 +1,10 @@
+ent-MobBaseScurret = скуррет
+    .desc = { ent-MobBaseAncestor.desc }
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobScurret = скуррет
+    .desc = Этих зверьков обычно зовут вава — они родом из болот планеты Вава и составляют основную часть «верного трудового коллектива» пиццерии Арнольда.
+    .suffix = { ent-SimpleMobBase.suffix }
+ent-MobBaseEmotionalSupportScurret = скуррет эмоциональной поддержки
+ent-MobEmotionalSupportScurret = скуррет эмоциональной поддержки
+    .desc = Этих зверьков обычно зовут вава — они родом из болот планеты Вава и составляют основную часть «верного трудового коллектива» пиццерии Арнольда. Этот тут временно подрабатывает.
+    .suffix = { ent-SimpleMobBase.suffix }

@@ -1,0 +1,15 @@
+ent-ClosetL3Filled = { ent-ClosetL3 }
+    .desc = { ent-ClosetL3.desc }
+    .suffix = заполненный, стандартный
+ent-ClosetL3VirologyFilled = { ent-ClosetL3 }
+    .desc = { ent-ClosetL3.desc }
+    .suffix = заполненный, вирусология
+ent-ClosetL3SecurityFilled = { ent-ClosetL3 }
+    .desc = { ent-ClosetL3.desc }
+    .suffix = заполненный, СБ
+ent-ClosetL3JanitorFilled = { ent-ClosetL3 }
+    .desc = { ent-ClosetL3.desc }
+    .suffix = заполненный, уборщик
+ent-ClosetL3ScienceFilled = { ent-ClosetL3 }
+    .desc = { ent-ClosetL3.desc }
+    .suffix = заполненный, наука

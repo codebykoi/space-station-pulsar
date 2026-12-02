@@ -1,0 +1,9 @@
+ent-BaseSimpleMob =
+    .suffix = ИИ
+    .desc = { "" }
+ent-SimpleSpaceMobBase =
+    .suffix = ИИ
+    .desc = { "" }
+ent-SimpleMobBase =
+    .suffix = ИИ
+    .desc = { "" }

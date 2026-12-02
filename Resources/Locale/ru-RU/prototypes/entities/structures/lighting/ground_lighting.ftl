@@ -1,0 +1,12 @@
+ent-LightPostSmall = фонарный столб
+    .desc = Всегда включённый светильник.
+    .suffix = всегда включённый
+ent-PoweredLightPostSmallEmpty = фонарный столб
+    .desc = Небольшой фонарный столб. Потребляет энергию и светит, если вставить в него лампу-трубку.
+    .suffix = пустой
+ent-PoweredLightPostSmall = фонарный столб
+    .desc = { ent-PoweredLightPostSmallEmpty.desc }
+    .suffix = {""}
+ent-PoweredLEDLightPostSmall = фонарный столб
+    .desc = { ent-PoweredLightPostSmallEmpty.desc }
+    .suffix = светодиодный

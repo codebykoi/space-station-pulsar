@@ -1,0 +1,9 @@
+ent-MobHivebot = хайвбот
+    .desc = Раздражающие механизированные вредители.
+    .suffix = { ent-BaseSimpleMob.suffix }
+ent-MobHivebotRanged = хайвбот
+    .desc = Раздражающие механизированные вредители. У этого есть пушка.
+    .suffix = дальнобойный
+ent-MobHivebotStrong = сильный хайвбот
+    .desc = Раздражающие механизированные вредители. Этот выглядит куда крепче обычного.
+    .suffix = { ent-MobHivebotRanged.suffix }

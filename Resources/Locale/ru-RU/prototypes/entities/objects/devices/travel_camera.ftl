@@ -1,0 +1,10 @@
+ent-TravelCamera = туристический фотоаппарат
+    .desc = Одна фотография стоит тысячи слов. Оснащён сверхъяркой вспышкой и встроенной самозаряжающейся фотоплёнкой.
+ent-BasePhotograph = фотография
+ent-PhotographBlack = { ent-BasePhotograph }
+ent-PhotographRed = { ent-BasePhotograph }
+ent-PhotographBlue = { ent-BasePhotograph }
+ent-PhotographGreen = { ent-BasePhotograph }
+ent-PhotographYellow = { ent-BasePhotograph }
+ent-PhotographPurple = { ent-BasePhotograph }
+ent-PhotographRainbow = { ent-BasePhotograph }

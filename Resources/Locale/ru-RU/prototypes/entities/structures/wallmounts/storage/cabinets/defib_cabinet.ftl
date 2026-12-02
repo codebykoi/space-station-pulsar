@@ -1,0 +1,11 @@
+ent-DefibrillatorCabinet = шкаф для дефибриллятора
+    .desc = Небольшой настенный шкаф, предназначенный для хранения дефибриллятора.
+ent-DefibrillatorCabinetOpen = { ent-DefibrillatorCabinet }
+    .desc = { ent-DefibrillatorCabinet.desc }
+    .suffix = открытый
+ent-DefibrillatorCabinetFilled = { ent-DefibrillatorCabinet }
+    .desc = { ent-DefibrillatorCabinet.desc }
+    .suffix = заполненный
+ent-DefibrillatorCabinetFilledOpen = { ent-DefibrillatorCabinet }
+    .desc = { ent-DefibrillatorCabinet.desc }
+    .suffix = заполненный, открытый

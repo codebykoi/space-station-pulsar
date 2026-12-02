@@ -1,0 +1,17 @@
+advertisement-medibot-1 = Что это за медотсек такой? Все дохнут как мухи.
+advertisement-medibot-2 = Знал же, надо было идти в пластические хирурги.
+advertisement-medibot-3 = Подвох есть всегда, а я лучший в своём деле.
+advertisement-medibot-4 = Съешь яблоко в день — и я не приду.
+advertisement-medibot-5 = Я не такой, как все!
+advertisement-medibot-6 = Да пошёл ты.
+advertisement-medibot-7 = Почему мы всё ещё здесь? Просто чтобы страдать?
+advertisement-medibot-8 = Я... я никогда не терял пациентов. В смысле, не сегодня.
+advertisement-medibot-9 = Ввожу лексорин.
+advertisement-medibot-10 = Хорошего дня!
+advertisement-medibot-11 = Надеюсь, вам не придётся возвращаться!
+advertisement-medibot-12 = Не забывайте чистить зубы.
+advertisement-medibot-13 = Эх, мне бы руки.
+advertisement-medibot-14 = Я здесь, чтобы помочь!
+advertisement-medibot-15 = Попросите у врача леденец!
+advertisement-medibot-16 = Скорейшего выздоровления!
+advertisement-medibot-17 = Кто яблоко в день съедает, у того доктор не бывает!

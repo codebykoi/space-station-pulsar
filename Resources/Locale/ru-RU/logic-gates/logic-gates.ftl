@@ -1,0 +1,15 @@
+logic-gate-examine = Сейчас это логический элемент «{$gate}».
+
+logic-gate-cycle = Переключено на логический элемент «{$gate}»
+
+power-sensor-examine = Сейчас проверяется { $output ->
+        [true] выходная
+       *[false] входная
+    } батарея сети.
+power-sensor-voltage-examine = Проверяется сеть питания: {$voltage}.
+
+power-sensor-switch = Переключено на проверку { $output ->
+        [true] выходной
+       *[false] входной
+    } батареи сети.
+power-sensor-voltage-switch = Сеть переключена на {$voltage}!

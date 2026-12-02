@@ -1,0 +1,10 @@
+ent-ClothingHeadHatAnimalCat = серая шапка-кошка
+    .desc = Милая и пушистая голова серой кошки.
+ent-ClothingHeadHatAnimalCatBrown = коричневая шапка-кошка
+    .desc = Милая и пушистая голова коричневой кошки.
+ent-ClothingHeadHatAnimalCatBlack = чёрная шапка-кошка
+    .desc = Милая и пушистая голова чёрной кошки.
+ent-ClothingHeadHatAnimalHeadslime = шапка-слайм
+    .desc = Зелёный липкий слайм — вы надеваете его себе на голову.
+ent-ClothingHeadHatAnimalMonkey = шапка-обезьяна
+    .desc = Это обезьянья голова. В области рта есть отверстие, чтобы можно было есть бананы.
