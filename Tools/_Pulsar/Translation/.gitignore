@@ -11,9 +11,5 @@ config.json
 # Exported review sheets
 exports/
 
-# Python caches
-__pycache__/
-*.pyc
-*.pyo
-.venv/
-venv/
+# Rust build artifacts
+target/

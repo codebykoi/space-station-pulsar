@@ -1,20 +1,22 @@
 # Инструмент локализации Space Station Pulsar
 
-CLI/TUI-инструмент для перевода `.ftl`-файлов и извлечения захардкоженных строк из `.yml`-прототипов SS14 с помощью ИИ (OpenRouter или локальные модели) и последующей ручной проверкой/редактурой человеком.
+CLI/TUI-инструмент на Rust (`pulsar-translate`) для перевода `.ftl`-файлов, руководств `ServerInfo` (`.xml`/`.txt`), строк карт и извлечения захардкоженных строк из `.yml`-прототипов SS14 с помощью ИИ (OpenRouter или локальные модели) и последующей ручной проверкой/редактурой человеком.
 
-#### Установка зависимостей
+#### Сборка
 
-Рекомендуется установить зависимости из `requirements.txt` (полноэкранный TUI, AST-валидатор Fluent, быстрый HTTP-клиент):
+Требуется установленный Rust toolchain (`cargo`):
 
 ```powershell
-pip install -r Tools/_Pulsar/Translation/requirements.txt
+cargo build --release --manifest-path Tools/_Pulsar/Translation/Cargo.toml
 ```
 
-> Базовые CLI-команды (`sync`, `extract-entities`, `extract-yaml`, `translate`, `review`, `export-review`, `import-review`, `apply`, `status`) также работают на стандартной библиотеке Python 3.10+ без установки пакетов; для `tui` требуется `textual`.
+Собранный бинарник: `Tools/_Pulsar/Translation/target/release/pulsar-translate.exe` (далее в примерах можно запускать его напрямую либо через `cargo run --release --manifest-path Tools/_Pulsar/Translation/Cargo.toml -- <команда>`).
 
-- `textual` + `rich` — полноэкранный TUI с пагинацией, прогресс-бары, цветной diff
-- `fluent.syntax` — официальный AST-валидатор Fluent от Mozilla
-- `httpx` — HTTP-клиент с пулом соединений и поддержкой прокси
+Встроенные зависимости (без внешних runtime-зависимостей):
+- `ratatui` + `crossterm` — полноэкранный TUI с пагинацией, подсветкой и цветным diff
+- `fluent-syntax` — официальный AST-валидатор Fluent от Mozilla
+- `rusqlite` (bundled SQLite) — локальная база прогресса и истории правок
+- `reqwest` — HTTP-клиент с пулом соединений и поддержкой прокси
 
 ---
 
@@ -22,7 +24,7 @@ pip install -r Tools/_Pulsar/Translation/requirements.txt
 
 ### 1. Первичная настройка
 ```powershell
-python Tools/_Pulsar/Translation/main.py init
+.\Tools\_Pulsar\Translation\target\release\pulsar-translate.exe init
 ```
 Укажите `OPENROUTER_API_KEY` (в окружении, `.env` или `config.json`) либо настройте `local` / `ollama`.
 
@@ -30,28 +32,28 @@ python Tools/_Pulsar/Translation/main.py init
 Чтобы сначала оценить качество модели (юмор, термины, синтаксис Fluent) без перевода всех 40 000 строк:
 ```powershell
 # Вариант А — перевести ~50 случайных строк равномерно из разных файлов (пары name + .desc держатся вместе):
-python Tools/_Pulsar/Translation/main.py translate --sample 50
+pulsar-translate translate --sample 50
 
 # Вариант Б — выбрать 5 случайных файлов и перевести их целиком:
-python Tools/_Pulsar/Translation/main.py translate --sample-files 5
+pulsar-translate translate --sample-files 5
 
 # То же одной командой с предварительной синхронизацией и Markdown-отчётом:
-python Tools/_Pulsar/Translation/main.py auto --with-entities --sample 60
+pulsar-translate auto --with-entities --sample 60
 
 # Сначала посмотреть, какие файлы попадут в выборку, без отправки запросов к ИИ (--dry-run):
-python Tools/_Pulsar/Translation/main.py translate --sample-files 5 --seed 42 --dry-run
+pulsar-translate translate --sample-files 5 --seed 42 --dry-run
 
 # Посмотреть весь пробный прогон целиком в TUI:
-python Tools/_Pulsar/Translation/main.py tui --run latest
+pulsar-translate tui --run latest
 ```
 
 ### 3. Запуск полного прогона одной командой (`auto`)
 ```powershell
 # Через OpenRouter (4 параллельных потока, сразу с сущностями из YAML и отчётом):
-python Tools/_Pulsar/Translation/main.py auto --with-entities --workers 4 --apply-drafts
+pulsar-translate auto --with-entities --workers 4 --apply-drafts
 
 # Через локальную модель Ollama (1 поток):
-python Tools/_Pulsar/Translation/main.py --provider ollama --model qwen2.5:14b auto --with-entities --apply-drafts
+pulsar-translate --provider ollama --model qwen2.5:14b auto --with-entities --apply-drafts
 ```
 - Прогресс сохраняется в `.state/ru-RU.sqlite3` после каждого батча (уже переведённые на пробном шаге строки повторно не переводятся).
 - Можно прервать (`Ctrl+C`) и запустить заново — перевод продолжится с того места, где остановился.
@@ -60,19 +62,19 @@ python Tools/_Pulsar/Translation/main.py --provider ollama --model qwen2.5:14b a
 ### 4. Как отследить, что переведено, а что нет
 ```powershell
 # Общий прогресс по проекту (строки, %, файлы готово/частично/не тронуто):
-python Tools/_Pulsar/Translation/main.py status
+pulsar-translate status
 
 # Пофайловая таблица (фильтры: all | untranslated | partial | done | has-drafts | needs-review | warnings):
-python Tools/_Pulsar/Translation/main.py files --filter partial
-python Tools/_Pulsar/Translation/main.py files --filter untranslated
-python Tools/_Pulsar/Translation/main.py files --filter needs-review
+pulsar-translate files --filter partial
+pulsar-translate files --filter untranslated
+pulsar-translate files --filter needs-review
 
 # История всех прогонов ИИ:
-python Tools/_Pulsar/Translation/main.py runs
+pulsar-translate runs
 
 # Подробный отчёт по последнему прогону (затронутые файлы, идиомы/шутки, предупреждения Fluent):
-python Tools/_Pulsar/Translation/main.py report --run latest
-python Tools/_Pulsar/Translation/main.py report --run latest -o Tools/_Pulsar/Translation/exports/run_report.md
+pulsar-translate report --run latest
+pulsar-translate report --run latest -o Tools/_Pulsar/Translation/exports/run_report.md
 ```
 
 ### 5. Выборочная проверка и принятие переводов после массового прогона
@@ -80,37 +82,37 @@ python Tools/_Pulsar/Translation/main.py report --run latest -o Tools/_Pulsar/Tr
 1. Сначала проверьте в TUI **проблемные и спорные места** (ошибки Fluent и заметки ИИ про идиомы/шутки):
    ```powershell
    # Предупреждения Fluent:
-   python Tools/_Pulsar/Translation/main.py tui --warnings-only
+   pulsar-translate tui --warnings-only
 
    # Строки, которые ИИ сам пометил для проверки человеком (шутки, идиомы, двусмысленности):
-   python Tools/_Pulsar/Translation/main.py tui --status needs_review --run latest
+   pulsar-translate tui --status needs_review --run latest
 
    # Только строки с заметками ИИ:
-   python Tools/_Pulsar/Translation/main.py tui --notes-only --run latest
+   pulsar-translate tui --notes-only --run latest
    ```
 2. Сделайте **случайную выборку по разным файлам** (`--sample N`), чтобы оценить общее качество прогона без ручной проверки всех строк (флаг работает в `tui`, `review` и `export-review`; опционально `--seed` фиксирует выборку):
    ```powershell
    # 100 случайных строк, равномерно набранных из разных файлов последнего прогона:
-   python Tools/_Pulsar/Translation/main.py tui --run latest --sample 100
+   pulsar-translate tui --run latest --sample 100
 
    # 50 случайных черновиков ИИ в конкретном разделе (с фиксированным seed):
-   python Tools/_Pulsar/Translation/main.py tui --status ai_draft --path prototypes/entities/ --sample 50 --seed 42
+   pulsar-translate tui --status ai_draft --path prototypes/entities/ --sample 50 --seed 42
 
    # Или выгрузить случайную выборку 150 строк в таблицу .tsv для быстрого просмотра в Excel/VS Code:
-   python Tools/_Pulsar/Translation/main.py export-review --run latest --sample 150 -o Tools/_Pulsar/Translation/exports/qa_sample.tsv
+   pulsar-translate export-review --run latest --sample 150 -o Tools/_Pulsar/Translation/exports/qa_sample.tsv
    ```
 3. Если качество выборки устраивает, **массово примите** все чистые черновики ИИ (`ai_draft` без предупреждений Fluent):
    ```powershell
    # Предпросмотр количества:
-   python Tools/_Pulsar/Translation/main.py approve --run latest --dry-run
+   pulsar-translate approve --run latest --dry-run
 
    # Принять (по всему прогону или по отдельной папке --path):
-   python Tools/_Pulsar/Translation/main.py approve --run latest
+   pulsar-translate approve --run latest
    ```
 4. Запишите принятые переводы в `Resources/Locale/ru-RU/`:
    ```powershell
-   python Tools/_Pulsar/Translation/main.py apply --dry-run --diff
-   python Tools/_Pulsar/Translation/main.py apply
+   pulsar-translate apply --dry-run --diff
+   pulsar-translate apply
    ```
 
 ---
@@ -119,31 +121,31 @@ python Tools/_Pulsar/Translation/main.py report --run latest -o Tools/_Pulsar/Tr
 
 ```powershell
 # 1. Синхронизация .ftl и/или entity из YAML:
-python Tools/_Pulsar/Translation/main.py sync --with-entities
+pulsar-translate sync --with-entities
 
 # 2. Перевод конкретного раздела с 2-проходной вычиткой идиом и шуток:
-python Tools/_Pulsar/Translation/main.py translate --path prototypes/entities/clothing/ --two-pass --workers 4
+pulsar-translate translate --path prototypes/entities/clothing/ --two-pass --workers 4
 
 # 3. Проверка в полноэкранном TUI:
-python Tools/_Pulsar/Translation/main.py tui --path prototypes/entities/clothing/
+pulsar-translate tui --path prototypes/entities/clothing/
 
 # 4. Запись в Resources/Locale/ru-RU/:
-python Tools/_Pulsar/Translation/main.py apply --path prototypes/entities/clothing/
+pulsar-translate apply --path prototypes/entities/clothing/
 ```
 
 ### Извлечение захардкоженных строк из YAML
 - **`extract-entities`** — по правилам SS14 (`LocalizationManager.Entity.cs`) генерирует `ent-<ID>`, `.desc`, `.suffix` и ссылки наследования `{ ent-Parent }` / `{ ent-Parent.desc }` **без изменения `.yml`**.
 - **`extract-yaml`** — для не-entity прототипов и полей компонентов (`--dry-run` по умолчанию; с `--apply` выносит ключи в `en-US` `.ftl` и заменяет строки в `.yml` на `LocId`):
   ```powershell
-  python Tools/_Pulsar/Translation/main.py extract-yaml --path _Pulsar --include-components --diff
-  python Tools/_Pulsar/Translation/main.py extract-yaml --path _Pulsar --include-components --apply
+  pulsar-translate extract-yaml --path _Pulsar --include-components --diff
+  pulsar-translate extract-yaml --path _Pulsar --include-components --apply
   ```
 
 ---
 
-## Горячие клавиши TUI (`python main.py tui`)
+## Горячие клавиши TUI (`pulsar-translate tui`)
 
-TUI использует `OptionList` с пагинацией по 200 строк на страницу (работает мгновенно даже на 40 000+ записей):
+TUI использует список с пагинацией по 200 строк на страницу (работает мгновенно даже на 40 000+ записей):
 - `Ctrl+S` — принять отредактированный перевод (`approved`) и перейти дальше
 - `Ctrl+A` — принять черновик ИИ как есть (`approved`)
 - `Ctrl+B` — массово принять все чистые `ai_draft` в текущем `.ftl`-файле
@@ -161,7 +163,7 @@ TUI использует `OptionList` с пагинацией по 200 стро�
 
 ### Экспорт/импорт таблиц для внешней правки
 ```powershell
-python Tools/_Pulsar/Translation/main.py export-review -o Tools/_Pulsar/Translation/exports/review.tsv --run latest --status needs_review
-python Tools/_Pulsar/Translation/main.py export-review -o Tools/_Pulsar/Translation/exports/sample.tsv --run latest --sample 100
-python Tools/_Pulsar/Translation/main.py import-review -i Tools/_Pulsar/Translation/exports/review.tsv
+pulsar-translate export-review -o Tools/_Pulsar/Translation/exports/review.tsv --run latest --status needs_review
+pulsar-translate export-review -o Tools/_Pulsar/Translation/exports/sample.tsv --run latest --sample 100
+pulsar-translate import-review -i Tools/_Pulsar/Translation/exports/review.tsv
 ```

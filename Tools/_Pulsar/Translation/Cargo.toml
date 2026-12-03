@@ -1,0 +1,40 @@
+[package]
+name = "pulsar-translate"
+version = "1.0.0"
+edition = "2021"
+description = "Space Station Pulsar Localization Tool (CLI + TUI, FTL + YAML + Guidebooks + Maps)"
+
+[[bin]]
+name = "pulsar-translate"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = "0.4"
+clap = { version = "4", features = ["derive"] }
+comfy-table = "7"
+crossterm = "0.28"
+csv = "1"
+ctrlc = "3"
+fluent-syntax = "0.11"
+indexmap = { version = "2", features = ["serde"] }
+indicatif = "0.17"
+owo-colors = "4"
+rand = "0.8"
+ratatui = "0.29"
+rayon = "1"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "native-tls", "gzip"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+similar = "2"
+tempfile = "3"
+unicode-width = "0.2"
+walkdir = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"

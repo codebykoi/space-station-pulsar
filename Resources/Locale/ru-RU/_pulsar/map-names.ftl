@@ -151,8 +151,6 @@ map-name-327d9cafe2e57ef0 = Воздушная тревога — Закулис
 map-name-b06537fe96c82acc = Воздушная тревога — Подсобка бара
 # EN: air alarm (Bar)
 map-name-3da041c6e86d952e = Воздушная тревога — Бар
-# EN: air alarm (bar)
-map-name-1678c0bae9e123ce = Воздушная тревога — Бар
 # EN: air alarm (basketball court)
 map-name-5c541320a2743ff1 = Воздушная тревога — Баскетбольная площадка
 # EN: air alarm (Bathroom)
